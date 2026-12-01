@@ -2,11 +2,11 @@ import { type INestApplication } from '@nestjs/common';
 import request from 'supertest';
 import { type App } from 'supertest/types';
 
+import { PrismaService } from '../src/prisma/prisma.service';
+import { inStoreScope } from '../src/prisma/store-scope';
 import { createTestApp } from './utils/create-test-app';
 import { resetDatabase } from './utils/database';
 import { createOwnerWithStore, type TestStoreOwner } from './utils/stores';
-import { PrismaService } from '../src/prisma/prisma.service';
-import { inStoreScope } from '../src/prisma/store-scope';
 
 /**
  * The database itself enforces tenant isolation for the restricted `booth_app` role, independently

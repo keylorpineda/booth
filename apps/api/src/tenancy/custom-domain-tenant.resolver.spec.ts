@@ -1,7 +1,7 @@
 import { type Request } from 'express';
 
-import { CustomDomainTenantResolver } from './custom-domain-tenant.resolver';
 import { type PrismaService } from '../prisma/prisma.service';
+import { CustomDomainTenantResolver } from './custom-domain-tenant.resolver';
 
 const mockRequest = (hostHeader?: string, forwardedHost?: string): Request =>
   ({

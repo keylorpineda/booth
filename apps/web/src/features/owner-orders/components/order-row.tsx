@@ -4,10 +4,10 @@ import { Link, useLocation } from 'react-router';
 
 import { type OwnerOrderSummary } from '@booth/shared';
 
+import { formatRelativeTime, minutesUntil } from '../../../lib/relative-time';
 import { OrderStatusBadge } from './order-status-badge';
 import { PaymentBadge } from './payment-badge';
 import { ReceiptVerificationBadge } from './receipt-verification-badge';
-import { formatRelativeTime, minutesUntil } from '../../../lib/relative-time';
 
 interface OrderRowProps {
   order: OwnerOrderSummary;

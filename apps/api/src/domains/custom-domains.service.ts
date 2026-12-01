@@ -4,9 +4,9 @@ import { HttpStatus, Injectable } from '@nestjs/common';
 
 import { type CreateCustomDomainInput, type CustomDomain } from '@booth/shared';
 
-import { DnsVerificationService } from './dns-verification.service';
 import { AppException } from '../common/errors/app.exception';
 import { PrismaService } from '../prisma/prisma.service';
+import { DnsVerificationService } from './dns-verification.service';
 
 interface CustomDomainRecord {
   id: string;

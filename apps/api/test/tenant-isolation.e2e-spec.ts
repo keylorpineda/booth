@@ -4,12 +4,12 @@ import { type App } from 'supertest/types';
 
 import { apiErrorSchema, categorySchema, productImageSchema, productSchema } from '@booth/shared';
 
+import { MEDIA_STORAGE } from '../src/media/media-storage';
+import { PrismaService } from '../src/prisma/prisma.service';
 import { createTestApp } from './utils/create-test-app';
 import { resetDatabase } from './utils/database';
 import { FakeMediaStorage, PNG } from './utils/fake-media-storage';
 import { createOwnerWithStore, type TestStoreOwner } from './utils/stores';
-import { MEDIA_STORAGE } from '../src/media/media-storage';
-import { PrismaService } from '../src/prisma/prisma.service';
 
 /**
  * Store A cannot be read or modified by store B. Every owner endpoint that takes an id is tried

@@ -2,12 +2,12 @@ import { HttpStatus, Inject, Injectable } from '@nestjs/common';
 
 import { MAX_PRODUCT_IMAGES, type ProductImage } from '@booth/shared';
 
-import { toImageDto } from './product.mapper';
-import { ProductsService } from './products.service';
 import { AppException } from '../../common/errors/app.exception';
 import { notFound } from '../../common/errors/not-found';
 import { MEDIA_STORAGE, type MediaStorage } from '../../media/media-storage';
 import { PrismaService } from '../../prisma/prisma.service';
+import { toImageDto } from './product.mapper';
+import { ProductsService } from './products.service';
 
 @Injectable()
 export class ProductImagesService {

@@ -2,9 +2,9 @@ import { QueryClientProvider } from '@tanstack/react-query';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { CategoriesPanel } from './categories-panel';
 import { createQueryClient } from '../../../lib/query-client';
 import { useSessionStore } from '../../auth/session-store';
+import { CategoriesPanel } from './categories-panel';
 
 const categories = [
   { id: 'c1', name: 'Panes', position: 0, isActive: true, productCount: 3 },

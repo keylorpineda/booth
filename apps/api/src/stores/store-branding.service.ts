@@ -2,11 +2,11 @@ import { HttpStatus, Inject, Injectable } from '@nestjs/common';
 
 import { type Store, type StoreImageKind, type UpdateStoreInput } from '@booth/shared';
 
-import { StorePresenter } from './store-presenter.service';
 import { AppException } from '../common/errors/app.exception';
 import { definedOnly } from '../common/utils/defined-only';
 import { MEDIA_STORAGE, type MediaStorage } from '../media/media-storage';
 import { PrismaService } from '../prisma/prisma.service';
+import { StorePresenter } from './store-presenter.service';
 
 const COLUMN = { logo: 'logoPublicId', cover: 'coverPublicId' } as const;
 

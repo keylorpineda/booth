@@ -1,6 +1,6 @@
+import { useDebouncedValue } from '../../hooks/use-debounced-value';
 import { useSlugAvailability } from './api';
 import { slugField } from './onboarding-form';
-import { useDebouncedValue } from '../../hooks/use-debounced-value';
 
 export type SlugStatus = 'idle' | 'checking' | 'available' | 'taken' | 'unavailable';
 

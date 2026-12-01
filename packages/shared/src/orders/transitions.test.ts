@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { canTransition } from './transitions';
 import { weeklyHoursSchema } from '../hours/schema';
+import { canTransition } from './transitions';
 
 describe('canTransition', () => {
   it.each([

@@ -2,10 +2,10 @@ import { type INestApplication } from '@nestjs/common';
 import request from 'supertest';
 import { type App } from 'supertest/types';
 
-import { createTestApp } from './utils/create-test-app';
-import { resetDatabase } from './utils/database';
 import { PrismaService } from '../src/prisma/prisma.service';
 import { DEMO_STORES, attachDemoImages, PANADERIA_SEED, seedDemoData } from '../src/seed';
+import { createTestApp } from './utils/create-test-app';
+import { resetDatabase } from './utils/database';
 
 const JOB_SECRET = 'job-secret-that-is-long-enough-1234567890';
 

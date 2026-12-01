@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import { type Store } from '@booth/shared';
 
+import { privacyFormSchema, toPrivacyForm, toPrivacyUpdate } from '../privacy/privacy-form';
 import {
   buildCurrencyOptions,
   buildTimeZoneOptions,
@@ -9,7 +10,6 @@ import {
   toLocalizationForm,
   toLocalizationUpdate,
 } from './localization-form';
-import { privacyFormSchema, toPrivacyForm, toPrivacyUpdate } from '../privacy/privacy-form';
 
 const baseStore: Store = {
   id: 's1',

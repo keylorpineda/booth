@@ -5,6 +5,13 @@ import { toast } from 'sonner';
 
 import { getCallingCode, type Store } from '@booth/shared';
 
+import { Button } from '../../../components/ui/button';
+import { Field } from '../../../components/ui/field';
+import { Input } from '../../../components/ui/input';
+import { Textarea } from '../../../components/ui/textarea';
+import { useErrorMessage } from '../../../hooks/use-error-message';
+import { useFormError } from '../../../hooks/use-form-error';
+import { useCanWrite } from '../../auth/use-can-write';
 import { useUpdateStoreMutation } from './api';
 import { BrandColorField } from './brand-color-field';
 import {
@@ -15,13 +22,6 @@ import {
   toProfileUpdate,
 } from './profile-form';
 import { StoreImageCard } from './store-image-card';
-import { Button } from '../../../components/ui/button';
-import { Field } from '../../../components/ui/field';
-import { Input } from '../../../components/ui/input';
-import { Textarea } from '../../../components/ui/textarea';
-import { useErrorMessage } from '../../../hooks/use-error-message';
-import { useFormError } from '../../../hooks/use-form-error';
-import { useCanWrite } from '../../auth/use-can-write';
 
 export function ProfilePanel({ store }: { store: Store }) {
   return (

@@ -1,12 +1,12 @@
 import { HttpStatus } from '@nestjs/common';
 
+import { AppException } from '../common/errors/app.exception';
 import {
   type ImageUrls,
   type MediaStorage,
   type StoredImage,
   type StoredPrivateFile,
 } from './media-storage';
-import { AppException } from '../common/errors/app.exception';
 
 /** Used in development when Cloudinary credentials are not set. */
 export class DisabledStorage implements MediaStorage {

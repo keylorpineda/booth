@@ -1,7 +1,7 @@
 import { type AuthResponse, authResponseSchema } from '@booth/shared';
 
-import { useSessionStore } from './session-store';
 import { api } from '../../lib/api-client';
+import { useSessionStore } from './session-store';
 
 let inFlight: Promise<boolean> | null = null;
 

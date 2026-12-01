@@ -1,9 +1,9 @@
 import { Global, Module } from '@nestjs/common';
 
+import { APP_CONFIG, type AppConfig } from '../config/app-config';
 import { CloudinaryStorage } from './cloudinary.storage';
 import { DisabledStorage } from './disabled.storage';
 import { MEDIA_STORAGE } from './media-storage';
-import { APP_CONFIG, type AppConfig } from '../config/app-config';
 
 @Global()
 @Module({

@@ -9,12 +9,6 @@ import {
   type Store,
 } from '@booth/shared';
 
-import {
-  type OrderingForm,
-  orderingFormSchema,
-  toOrderingForm,
-  toOrderingUpdate,
-} from './ordering-form';
 import { FormAlert } from '../../../components/feedback/form-alert';
 import { Button } from '../../../components/ui/button';
 import { Field } from '../../../components/ui/field';
@@ -24,6 +18,12 @@ import { useErrorMessage } from '../../../hooks/use-error-message';
 import { useFormError } from '../../../hooks/use-form-error';
 import { useCanWrite } from '../../auth/use-can-write';
 import { useUpdateStoreMutation } from '../profile/api';
+import {
+  type OrderingForm,
+  orderingFormSchema,
+  toOrderingForm,
+  toOrderingUpdate,
+} from './ordering-form';
 
 /** Ordering options: pickup + address, delivery, cash, closed orders and pending expiration window. */
 export function OrderingOptionsCard({ store }: { store: Store }) {

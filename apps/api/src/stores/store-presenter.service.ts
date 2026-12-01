@@ -2,11 +2,11 @@ import { Inject, Injectable } from '@nestjs/common';
 
 import { type Store } from '@booth/shared';
 
-import { toStoreDto } from './store.mapper';
 import { type Store as StoreRecord } from '../generated/prisma/client';
 import { MEDIA_STORAGE, type MediaStorage } from '../media/media-storage';
 import { type Db } from '../prisma/prisma-tx';
 import { PrismaService } from '../prisma/prisma.service';
+import { toStoreDto } from './store.mapper';
 
 /** Builds the owner store DTO, including facts that need a query (can the currency change?). */
 @Injectable()

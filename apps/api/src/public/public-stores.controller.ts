@@ -12,7 +12,6 @@ import {
   quoteRequestSchema,
 } from '@booth/shared';
 
-import { PublicStoreService } from './public-store.service';
 import { Public } from '../auth/decorators/public.decorator';
 import { RateLimit } from '../common/rate-limit/rate-limit.decorator';
 import { ApiZodBody, ZodBody } from '../common/validation/zod.decorators';
@@ -21,6 +20,7 @@ import { OrderQuoteService } from '../orders/order-quote.service';
 import { CurrentTenant } from '../tenancy/current-tenant.decorator';
 import { type Tenant } from '../tenancy/tenant-resolver';
 import { TenantGuard } from '../tenancy/tenant.guard';
+import { PublicStoreService } from './public-store.service';
 
 @ApiTags('storefront')
 @ApiParam({ name: 'slug', example: 'panaderia-la-esquina', required: false })

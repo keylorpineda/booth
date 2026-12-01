@@ -11,10 +11,10 @@ import {
   type Store,
 } from '@booth/shared';
 
-import { StorePresenter } from './store-presenter.service';
 import { AppException } from '../common/errors/app.exception';
 import { isUniqueViolation } from '../prisma/prisma-errors';
 import { PrismaService } from '../prisma/prisma.service';
+import { StorePresenter } from './store-presenter.service';
 
 @Injectable()
 export class StoresService {

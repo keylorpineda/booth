@@ -9,10 +9,10 @@ import {
   publicStoreSchema,
 } from '@booth/shared';
 
+import { PrismaService } from '../src/prisma/prisma.service';
 import { createTestApp } from './utils/create-test-app';
 import { resetDatabase } from './utils/database';
 import { createOwnerWithStore, type TestStoreOwner } from './utils/stores';
-import { PrismaService } from '../src/prisma/prisma.service';
 
 describe('owner settings: payment methods, zones and hours', () => {
   let app: INestApplication<App>;

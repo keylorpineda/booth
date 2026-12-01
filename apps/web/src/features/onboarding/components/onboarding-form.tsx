@@ -4,8 +4,6 @@ import { useTranslation } from 'react-i18next';
 
 import { getCallingCode, slugify } from '@booth/shared';
 
-import { CountrySelect } from './country-select';
-import { SlugStatus } from './slug-status';
 import { FormAlert } from '../../../components/feedback/form-alert';
 import { Button } from '../../../components/ui/button';
 import { Field } from '../../../components/ui/field';
@@ -22,6 +20,8 @@ import {
   toCreateStoreInput,
 } from '../onboarding-form';
 import { useSlugStatus } from '../use-slug-status';
+import { CountrySelect } from './country-select';
+import { SlugStatus } from './slug-status';
 
 export function OnboardingForm() {
   const { t } = useTranslation();

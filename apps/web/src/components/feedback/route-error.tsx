@@ -2,13 +2,13 @@ import { House, RotateCw } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { isRouteErrorResponse, Link, useRouteError } from 'react-router';
 
-import { StatusScreen } from './status-screen';
-import { UpdateAvailable } from './update-available';
 import { ApiError } from '../../lib/api-client';
 import { isChunkLoadError } from '../../lib/stale-deploy';
 import { NotFoundPage } from '../../pages/not-found-page';
 import { StoreSignIllustration } from '../illustrations/store-sign';
 import { Button, buttonVariants } from '../ui/button';
+import { StatusScreen } from './status-screen';
+import { UpdateAvailable } from './update-available';
 
 /**
  * Route `errorElement`: replaces React Router's default error page. A reload is the retry

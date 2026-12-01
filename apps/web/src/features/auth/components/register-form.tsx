@@ -4,7 +4,6 @@ import { useTranslation } from 'react-i18next';
 
 import { PASSWORD_MIN_LENGTH } from '@booth/shared';
 
-import { PasswordInput } from './password-input';
 import { FormAlert } from '../../../components/feedback/form-alert';
 import { Button } from '../../../components/ui/button';
 import { Field } from '../../../components/ui/field';
@@ -13,6 +12,7 @@ import { useErrorMessage } from '../../../hooks/use-error-message';
 import { useFormError } from '../../../hooks/use-form-error';
 import { useRegisterMutation } from '../api';
 import { type RegisterForm as RegisterValues, registerFormSchema } from '../auth-forms';
+import { PasswordInput } from './password-input';
 
 export function RegisterForm() {
   const { t } = useTranslation();

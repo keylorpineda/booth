@@ -1,5 +1,6 @@
 import { Module } from '@nestjs/common';
 
+import { ReceiptsModule } from '../receipts/receipts.module';
 import { ExpireOrdersJob } from './jobs/expire-orders.job';
 import { InternalJobsController } from './jobs/internal-jobs.controller';
 import { OrderCreationService } from './order-creation.service';
@@ -11,7 +12,6 @@ import { OwnerOrdersController } from './owner/owner-orders.controller';
 import { OwnerOrdersService } from './owner/owner-orders.service';
 import { StockService } from './stock.service';
 import { TrackingService } from './tracking.service';
-import { ReceiptsModule } from '../receipts/receipts.module';
 
 @Module({
   imports: [ReceiptsModule],

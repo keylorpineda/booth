@@ -26,13 +26,13 @@ import {
   updateProductSchema,
 } from '@booth/shared';
 
-import { ProductImagesService } from './product-images.service';
-import { ProductsService } from './products.service';
 import { CurrentStore } from '../../auth/decorators/current-store.decorator';
 import { Roles } from '../../auth/decorators/roles.decorator';
 import { ApiZodBody, ZodBody, ZodQuery } from '../../common/validation/zod.decorators';
 import { assertImageFile } from '../../media/image-file';
 import { ImageUpload } from '../../media/image-upload.decorator';
+import { ProductImagesService } from './product-images.service';
+import { ProductsService } from './products.service';
 
 @ApiTags('catalog')
 @ApiBearerAuth()

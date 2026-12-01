@@ -2,8 +2,8 @@ import { render, screen } from '@testing-library/react';
 import { createMemoryRouter, RouterProvider } from 'react-router';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { RouteError } from './route-error';
 import { ApiError } from '../../lib/api-client';
+import { RouteError } from './route-error';
 
 function renderThrowing(error: unknown) {
   const Boom = () => {

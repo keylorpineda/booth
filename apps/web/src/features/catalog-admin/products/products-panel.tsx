@@ -1,10 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { toast } from 'sonner';
 
-import { AddProductLink } from './add-product-link';
-import { useProducts, useReorderProducts } from './api';
-import { ProductRow } from './product-row';
-import { useProductFilters } from './use-product-filters';
 import { ErrorState } from '../../../components/feedback/error-state';
 import { EmptyBagIllustration } from '../../../components/illustrations/empty-bag';
 import { Button } from '../../../components/ui/button';
@@ -18,6 +14,10 @@ import { useCanWrite } from '../../auth/use-can-write';
 import { useOwnerStore } from '../../dashboard/api';
 import { useOwnerMoney } from '../../dashboard/use-owner-money';
 import { useCategories } from '../categories/api';
+import { AddProductLink } from './add-product-link';
+import { useProducts, useReorderProducts } from './api';
+import { ProductRow } from './product-row';
+import { useProductFilters } from './use-product-filters';
 
 /** Every product in display order, with search, category filter and reorder. */
 export function ProductsPanel() {

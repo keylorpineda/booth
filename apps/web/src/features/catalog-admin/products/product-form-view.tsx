@@ -2,8 +2,6 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 
-import { type ProductForm, productFormSchema } from './product-form';
-import { StockFields } from './stock-fields';
 import { Button } from '../../../components/ui/button';
 import { Field } from '../../../components/ui/field';
 import { Input } from '../../../components/ui/input';
@@ -14,6 +12,8 @@ import { Textarea } from '../../../components/ui/textarea';
 import { useFormError } from '../../../hooks/use-form-error';
 import { useCanWrite } from '../../auth/use-can-write';
 import { useCategories } from '../categories/api';
+import { type ProductForm, productFormSchema } from './product-form';
+import { StockFields } from './stock-fields';
 
 interface ProductFormViewProps {
   defaultValues: ProductForm;

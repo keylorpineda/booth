@@ -2,13 +2,13 @@ import { HttpStatus, Inject, Injectable, Logger, Optional } from '@nestjs/common
 
 import { readableForeground, type Tracking } from '@booth/shared';
 
-import { OrderExpirationService } from './order-expiration.service';
 import { AppException } from '../common/errors/app.exception';
 import { notFound } from '../common/errors/not-found';
 import { type ReceiptType } from '../media/image-file';
 import { MEDIA_STORAGE, type MediaStorage } from '../media/media-storage';
 import { PrismaService } from '../prisma/prisma.service';
 import { ReceiptVerificationService } from '../receipts/receipt-verification.service';
+import { OrderExpirationService } from './order-expiration.service';
 
 const OPEN_STATUSES = new Set(['PENDING', 'CONFIRMED', 'PREPARING', 'READY']);
 

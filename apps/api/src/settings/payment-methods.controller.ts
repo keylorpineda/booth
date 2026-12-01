@@ -21,10 +21,10 @@ import {
   updatePaymentMethodSchema,
 } from '@booth/shared';
 
-import { PaymentMethodsService } from './payment-methods.service';
 import { CurrentStore } from '../auth/decorators/current-store.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { ApiZodBody, ZodBody } from '../common/validation/zod.decorators';
+import { PaymentMethodsService } from './payment-methods.service';
 
 @ApiTags('settings')
 @ApiBearerAuth()

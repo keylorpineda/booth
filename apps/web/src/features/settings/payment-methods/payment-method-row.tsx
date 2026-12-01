@@ -4,15 +4,15 @@ import { toast } from 'sonner';
 
 import { type PaymentMethod } from '@booth/shared';
 
-import { usePaymentMethodMutations } from './api';
-import { toPaymentMethodForm, toPaymentMethodInput } from './payment-method-form';
-import { PaymentMethodFormView } from './payment-method-form-view';
 import { ConfirmDialog } from '../../../components/ui/confirm-dialog';
 import { Switch } from '../../../components/ui/switch';
 import { useErrorMessage } from '../../../hooks/use-error-message';
 import { cn } from '../../../lib/cn';
 import { useCanWrite } from '../../auth/use-can-write';
 import { CategoryRowActions } from '../../catalog-admin/categories/category-row-actions';
+import { usePaymentMethodMutations } from './api';
+import { toPaymentMethodForm, toPaymentMethodInput } from './payment-method-form';
+import { PaymentMethodFormView } from './payment-method-form-view';
 
 interface PaymentMethodRowProps {
   method: PaymentMethod;

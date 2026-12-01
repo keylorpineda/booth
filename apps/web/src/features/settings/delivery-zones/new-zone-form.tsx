@@ -4,8 +4,6 @@ import { Controller, useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { toast } from 'sonner';
 
-import { useDeliveryZoneMutations } from './api';
-import { toZoneInput, type ZoneForm, zoneFormSchema } from './zone-form';
 import { Button } from '../../../components/ui/button';
 import { Field } from '../../../components/ui/field';
 import { Input } from '../../../components/ui/input';
@@ -14,6 +12,8 @@ import { useErrorMessage } from '../../../hooks/use-error-message';
 import { useFormError } from '../../../hooks/use-form-error';
 import { ApiError } from '../../../lib/api-client';
 import { useCanWrite } from '../../auth/use-can-write';
+import { useDeliveryZoneMutations } from './api';
+import { toZoneInput, type ZoneForm, zoneFormSchema } from './zone-form';
 
 /** Adds a new delivery zone with name and fee in the store currency. */
 export function NewZoneForm({ currency, locale }: { currency: string; locale: string }) {

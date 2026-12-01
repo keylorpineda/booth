@@ -3,9 +3,9 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { formatMoney, type OwnerOrder } from '@booth/shared';
 
-import { ReceiptVerificationCard } from './receipt-verification-card';
 import { useSessionStore } from '../../auth/session-store';
 import { type useOrderActions } from '../use-order-actions';
+import { ReceiptVerificationCard } from './receipt-verification-card';
 
 const baseOrder: OwnerOrder = {
   id: 'o1',

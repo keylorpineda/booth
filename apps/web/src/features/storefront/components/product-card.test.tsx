@@ -4,9 +4,9 @@ import { describe, expect, it, vi } from 'vitest';
 
 import { type PublicProduct, type PublicStore } from '@booth/shared';
 
-import { ProductCard } from './product-card';
 import { type Cart } from '../../cart/use-cart';
 import { StoreProvider } from '../store-context';
+import { ProductCard } from './product-card';
 
 const store = {
   slug: 'bakery',

@@ -3,11 +3,11 @@ import { useTranslation } from 'react-i18next';
 
 import { DEFAULT_BRAND_COLOR, readableForeground, toMinor } from '@booth/shared';
 
-import { isValidHexColor } from './profile-form';
 import { Field } from '../../../components/ui/field';
 import { Input } from '../../../components/ui/input';
 import { brandProps } from '../../../lib/theme';
 import { useOwnerMoney } from '../../dashboard/use-owner-money';
+import { isValidHexColor } from './profile-form';
 
 interface BrandColorFieldProps {
   value: string;

@@ -1,8 +1,8 @@
 import { HttpStatus } from '@nestjs/common';
 
-import { MembershipsService } from './memberships.service';
 import { AppException } from '../common/errors/app.exception';
 import { type PrismaService } from '../prisma/prisma.service';
+import { MembershipsService } from './memberships.service';
 
 describe('MembershipsService', () => {
   let service: MembershipsService;

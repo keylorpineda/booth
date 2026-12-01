@@ -1,11 +1,11 @@
 import { AnimatePresence, m } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 
+import { type FlowStep } from '../../use-flow-step';
 import { CatalogScene } from './catalog-scene';
 import { ReadyScene } from './ready-scene';
 import { ReceiptScene } from './receipt-scene';
 import { WhatsappScene } from './whatsapp-scene';
-import { type FlowStep } from '../../use-flow-step';
 
 const SCENES = {
   catalog: CatalogScene,
