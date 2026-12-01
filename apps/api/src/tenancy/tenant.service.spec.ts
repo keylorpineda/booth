@@ -1,9 +1,9 @@
 import { type Request } from 'express';
 
+import { type PrismaService } from '../prisma/prisma.service';
 import { PathTenantResolver } from './path-tenant.resolver';
 import { type TenantResolver } from './tenant-resolver';
 import { TenantService } from './tenant.service';
-import { type PrismaService } from '../prisma/prisma.service';
 
 const requestWith = (params: Record<string, string>, host = 'booth.example'): Request =>
   ({ params, headers: { host } }) as unknown as Request;

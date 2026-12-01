@@ -11,10 +11,10 @@ import {
   publicStoreSchema,
 } from '@booth/shared';
 
-import { createTestApp } from './utils/create-test-app';
-import { resetDatabase } from './utils/database';
 import { PrismaService } from '../src/prisma/prisma.service';
 import { CAFE_SEED, DEMO_PASSWORD, PANADERIA_SEED, seedDemoData } from '../src/seed';
+import { createTestApp } from './utils/create-test-app';
+import { resetDatabase } from './utils/database';
 
 const ownerOrdersPageSchema = paginatedSchema(ownerOrderSummarySchema);
 

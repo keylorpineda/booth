@@ -4,14 +4,14 @@ import { toast } from 'sonner';
 
 import { type Category } from '@booth/shared';
 
-import { useCategoryMutations } from './api';
-import { CategoryNameEditor } from './category-name-editor';
-import { CategoryRowActions } from './category-row-actions';
 import { ConfirmDialog } from '../../../components/ui/confirm-dialog';
 import { Switch } from '../../../components/ui/switch';
 import { useErrorMessage } from '../../../hooks/use-error-message';
 import { cn } from '../../../lib/cn';
 import { useCanWrite } from '../../auth/use-can-write';
+import { useCategoryMutations } from './api';
+import { CategoryNameEditor } from './category-name-editor';
+import { CategoryRowActions } from './category-row-actions';
 
 interface CategoryRowProps {
   category: Category;

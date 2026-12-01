@@ -3,10 +3,10 @@ import { render, screen, within } from '@testing-library/react';
 import { createMemoryRouter, RouterProvider } from 'react-router';
 import { beforeEach, describe, expect, it } from 'vitest';
 
-import { DashboardShell } from './dashboard-shell';
 import { createQueryClient } from '../../../lib/query-client';
 import { useSessionStore } from '../../auth/session-store';
 import { useCanWrite } from '../../auth/use-can-write';
+import { DashboardShell } from './dashboard-shell';
 
 function SaveButton() {
   return (

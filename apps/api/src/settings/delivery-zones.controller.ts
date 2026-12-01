@@ -21,10 +21,10 @@ import {
   updateDeliveryZoneSchema,
 } from '@booth/shared';
 
-import { DeliveryZonesService } from './delivery-zones.service';
 import { CurrentStore } from '../auth/decorators/current-store.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { ApiZodBody, ZodBody } from '../common/validation/zod.decorators';
+import { DeliveryZonesService } from './delivery-zones.service';
 
 @ApiTags('settings')
 @ApiBearerAuth()

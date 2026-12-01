@@ -1,7 +1,6 @@
 import { AnimatePresence, m } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 
-import { OrderRow } from './order-row';
 import { ErrorState } from '../../../components/feedback/error-state';
 import { EmptyBagIllustration } from '../../../components/illustrations/empty-bag';
 import { Button } from '../../../components/ui/button';
@@ -11,6 +10,7 @@ import { useNow } from '../../../hooks/use-now';
 import { useOwnerMoney } from '../../dashboard/use-owner-money';
 import { useOwnerOrders } from '../api';
 import { type OrderFilters } from '../order-filters';
+import { OrderRow } from './order-row';
 
 /** Orders for the current filters, with "load more" and a refresh every 30 seconds. */
 export function OrderList({ filters }: { filters: OrderFilters }) {

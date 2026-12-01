@@ -1,6 +1,6 @@
+import { api, ApiError, type RequestOptions } from '../../lib/api-client';
 import { refreshSession } from './session';
 import { useSessionStore } from './session-store';
-import { api, ApiError, type RequestOptions } from '../../lib/api-client';
 
 const isExpiredToken = (error: unknown) =>
   error instanceof ApiError && error.status === 401 && error.code === 'UNAUTHENTICATED';

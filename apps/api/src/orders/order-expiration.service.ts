@@ -1,8 +1,8 @@
 import { Injectable, Logger } from '@nestjs/common';
 
-import { StockService } from './stock.service';
 import { Prisma } from '../generated/prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
+import { StockService } from './stock.service';
 
 /**
  * Expires unconfirmed orders whose window has passed and releases their stock.

@@ -2,8 +2,8 @@ import { Module } from '@nestjs/common';
 import { APP_GUARD } from '@nestjs/core';
 import { ThrottlerGuard, ThrottlerModule } from '@nestjs/throttler';
 
-import { rateLimitBucketOf } from './rate-limit.decorator';
 import { APP_CONFIG, type AppConfig } from '../../config/app-config';
+import { rateLimitBucketOf } from './rate-limit.decorator';
 
 /**
  * Every route gets the `default` bucket. Routes marked with `@RateLimit('auth' | 'public-orders')`

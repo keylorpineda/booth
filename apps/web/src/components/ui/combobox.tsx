@@ -1,9 +1,9 @@
 import { Check, ChevronDown } from 'lucide-react';
 import { type KeyboardEvent, useId, useMemo, useRef, useState } from 'react';
 
+import { cn } from '../../lib/cn';
 import { type FieldControlProps } from './field';
 import { controlClass } from './input';
-import { cn } from '../../lib/cn';
 
 export interface ComboboxOption {
   value: string;

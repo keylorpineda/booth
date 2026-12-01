@@ -3,8 +3,8 @@ import { AlertDialog } from 'radix-ui';
 import { type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { Button } from './button';
 import { spring } from '../../lib/motion';
+import { Button } from './button';
 
 interface ConfirmDialogProps {
   open: boolean;

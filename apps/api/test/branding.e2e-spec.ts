@@ -4,12 +4,12 @@ import { type App } from 'supertest/types';
 
 import { apiErrorSchema, storeSchema } from '@booth/shared';
 
+import { MEDIA_STORAGE } from '../src/media/media-storage';
+import { PrismaService } from '../src/prisma/prisma.service';
 import { createTestApp } from './utils/create-test-app';
 import { resetDatabase } from './utils/database';
 import { FakeMediaStorage, PDF, PNG } from './utils/fake-media-storage';
 import { createOwnerWithStore, type TestStoreOwner } from './utils/stores';
-import { MEDIA_STORAGE } from '../src/media/media-storage';
-import { PrismaService } from '../src/prisma/prisma.service';
 
 describe('store settings and branding', () => {
   let app: INestApplication<App>;

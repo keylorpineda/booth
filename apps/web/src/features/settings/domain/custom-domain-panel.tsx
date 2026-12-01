@@ -12,12 +12,6 @@ import {
   VERIFICATION_TXT_RECORD_PREFIX,
 } from '@booth/shared';
 
-import {
-  useCreateCustomDomainMutation,
-  useCustomDomainQuery,
-  useRemoveCustomDomainMutation,
-  useVerifyCustomDomainMutation,
-} from './api';
 import { Badge } from '../../../components/ui/badge';
 import { Button } from '../../../components/ui/button';
 import { ConfirmDialog } from '../../../components/ui/confirm-dialog';
@@ -28,6 +22,12 @@ import { Skeleton } from '../../../components/ui/skeleton';
 import { useErrorMessage } from '../../../hooks/use-error-message';
 import { useFormError } from '../../../hooks/use-form-error';
 import { useCanWrite } from '../../auth/use-can-write';
+import {
+  useCreateCustomDomainMutation,
+  useCustomDomainQuery,
+  useRemoveCustomDomainMutation,
+  useVerifyCustomDomainMutation,
+} from './api';
 
 export function CustomDomainPanel({ store }: { store: Store }) {
   const { t } = useTranslation();

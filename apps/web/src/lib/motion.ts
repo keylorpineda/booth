@@ -1,4 +1,4 @@
-import { type Transition, type Variants } from 'motion/react';
+import { stagger, type Transition, type Variants } from 'motion/react';
 
 /**
  * Motion presets shared by every component. The app root wraps everything in
@@ -19,9 +19,9 @@ export const fadeUp: Variants = {
   visible: { opacity: 1, y: 0, transition: spring.gentle },
 };
 
-export const staggerChildren = (stagger = 0.04): Variants => ({
+export const staggerChildren = (interval = 0.04): Variants => ({
   hidden: {},
-  visible: { transition: { staggerChildren: stagger } },
+  visible: { transition: { delayChildren: stagger(interval) } },
 });
 
 /** Press feedback for anything tappable. */

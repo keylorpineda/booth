@@ -1,11 +1,11 @@
 import { Copy, Plus, Trash2 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
-import { makeShift, type ShiftInput, type ShiftIssue } from './hours-form';
 import { Button } from '../../../components/ui/button';
 import { Input } from '../../../components/ui/input';
 import { Switch } from '../../../components/ui/switch';
 import { formatWeekday } from '../../storefront/hours-format';
+import { makeShift, type ShiftInput, type ShiftIssue } from './hours-form';
 
 interface WeekdayRowProps {
   weekday: number;

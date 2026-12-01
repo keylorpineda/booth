@@ -7,6 +7,9 @@ import {
   type Session,
 } from '@booth/shared';
 
+import { AppException } from '../common/errors/app.exception';
+import { isUniqueViolation } from '../prisma/prisma-errors';
+import { PrismaService } from '../prisma/prisma.service';
 import { AccessTokenService } from './access-token.service';
 import { PasswordService } from './password.service';
 import {
@@ -14,9 +17,6 @@ import {
   type IssuedRefreshToken,
   RefreshTokenService,
 } from './refresh-token.service';
-import { AppException } from '../common/errors/app.exception';
-import { isUniqueViolation } from '../prisma/prisma-errors';
-import { PrismaService } from '../prisma/prisma.service';
 
 export interface AuthResult {
   body: AuthResponse;

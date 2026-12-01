@@ -2,7 +2,6 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { useForm } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 
-import { PasswordInput } from './password-input';
 import { FormAlert } from '../../../components/feedback/form-alert';
 import { Button } from '../../../components/ui/button';
 import { Field } from '../../../components/ui/field';
@@ -11,6 +10,7 @@ import { useErrorMessage } from '../../../hooks/use-error-message';
 import { useFormError } from '../../../hooks/use-form-error';
 import { useLoginMutation } from '../api';
 import { type LoginForm as LoginValues, loginFormSchema } from '../auth-forms';
+import { PasswordInput } from './password-input';
 
 export function LoginForm() {
   const { t } = useTranslation();

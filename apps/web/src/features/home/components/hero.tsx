@@ -3,11 +3,11 @@ import { m } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
 
-import { FlowPhone } from './flow/flow-phone';
-import { FlowSteps } from './flow/flow-steps';
 import { buttonVariants } from '../../../components/ui/button';
 import { fadeUp, staggerChildren } from '../../../lib/motion';
 import { useFlowStep } from '../use-flow-step';
+import { FlowPhone } from './flow/flow-phone';
+import { FlowSteps } from './flow/flow-steps';
 
 /**
  * Headline, two actions and the animated ordering flow. Phones read text → animation → steps;

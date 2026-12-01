@@ -4,8 +4,8 @@ import { type App } from 'supertest/types';
 
 import { healthResponseSchema, livenessResponseSchema } from '@booth/shared';
 
-import { createTestApp } from './utils/create-test-app';
 import { PrismaService } from '../src/prisma/prisma.service';
+import { createTestApp } from './utils/create-test-app';
 
 const databaseDown = {
   provide: PrismaService,

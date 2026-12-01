@@ -21,10 +21,10 @@ import {
   updateCategorySchema,
 } from '@booth/shared';
 
-import { CategoriesService } from './categories.service';
 import { CurrentStore } from '../../auth/decorators/current-store.decorator';
 import { Roles } from '../../auth/decorators/roles.decorator';
 import { ApiZodBody, ZodBody } from '../../common/validation/zod.decorators';
+import { CategoriesService } from './categories.service';
 
 @ApiTags('catalog')
 @ApiBearerAuth()

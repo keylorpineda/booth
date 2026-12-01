@@ -1,9 +1,9 @@
 import { createBrowserRouter } from 'react-router';
 
-import { RootLayout } from './root-layout';
 import { RouteError } from '../components/feedback/route-error';
 import { getDomainInfo } from '../lib/domain';
 import { NotFoundPage } from '../pages/not-found-page';
+import { RootLayout } from './root-layout';
 
 const domainInfo = getDomainInfo();
 

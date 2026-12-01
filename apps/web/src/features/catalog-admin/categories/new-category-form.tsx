@@ -3,12 +3,12 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { toast } from 'sonner';
 
-import { useCategoryMutations } from './api';
 import { Button } from '../../../components/ui/button';
 import { Field } from '../../../components/ui/field';
 import { Input } from '../../../components/ui/input';
 import { useErrorMessage } from '../../../hooks/use-error-message';
 import { useCanWrite } from '../../auth/use-can-write';
+import { useCategoryMutations } from './api';
 
 /** Adds a category; the API refuses duplicate names (CATEGORY_NAME_TAKEN, shown on the field). */
 export function NewCategoryForm() {

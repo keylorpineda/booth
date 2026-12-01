@@ -5,6 +5,13 @@ import { toast } from 'sonner';
 
 import { type BusinessHour, type Store } from '@booth/shared';
 
+import { ErrorState } from '../../../components/feedback/error-state';
+import { Button } from '../../../components/ui/button';
+import { Skeleton } from '../../../components/ui/skeleton';
+import { SwitchField } from '../../../components/ui/switch-field';
+import { useErrorMessage } from '../../../hooks/use-error-message';
+import { useCanWrite } from '../../auth/use-can-write';
+import { useUpdateStoreMutation } from '../profile/api';
 import { useBusinessHours, useReplaceBusinessHoursMutation } from './api';
 import {
   copyDayTo,
@@ -16,13 +23,6 @@ import {
   type WeekSchedule,
 } from './hours-form';
 import { WeekdayRow } from './weekday-row';
-import { ErrorState } from '../../../components/feedback/error-state';
-import { Button } from '../../../components/ui/button';
-import { Skeleton } from '../../../components/ui/skeleton';
-import { SwitchField } from '../../../components/ui/switch-field';
-import { useErrorMessage } from '../../../hooks/use-error-message';
-import { useCanWrite } from '../../auth/use-can-write';
-import { useUpdateStoreMutation } from '../profile/api';
 
 const WEEKDAYS_MON_FRI = [1, 2, 3, 4, 5] as const;
 

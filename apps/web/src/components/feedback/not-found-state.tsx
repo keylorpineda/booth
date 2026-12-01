@@ -1,7 +1,7 @@
 import { type ReactNode } from 'react';
 
-import { StatusScreen } from './status-screen';
 import { LostSearchIllustration } from '../illustrations/lost-search';
+import { StatusScreen } from './status-screen';
 
 interface NotFoundStateProps {
   title: string;

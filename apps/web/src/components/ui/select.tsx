@@ -1,8 +1,8 @@
 import { ChevronDown } from 'lucide-react';
 import { type ComponentProps } from 'react';
 
-import { controlClass } from './input';
 import { cn } from '../../lib/cn';
+import { controlClass } from './input';
 
 /** Native select: the platform picker is the best one on phones. */
 export function Select({ className, children, ...props }: ComponentProps<'select'>) {

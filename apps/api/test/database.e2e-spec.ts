@@ -1,8 +1,8 @@
 import { type INestApplication } from '@nestjs/common';
 
+import { PrismaService } from '../src/prisma/prisma.service';
 import { createTestApp } from './utils/create-test-app';
 import { resetDatabase } from './utils/database';
-import { PrismaService } from '../src/prisma/prisma.service';
 
 describe('database schema', () => {
   let app: INestApplication;

@@ -1,8 +1,8 @@
 import { type CanActivate, type ExecutionContext, HttpStatus, Injectable } from '@nestjs/common';
 import { type Request } from 'express';
 
-import { TenantService } from './tenant.service';
 import { AppException } from '../common/errors/app.exception';
+import { TenantService } from './tenant.service';
 
 /** For public storefront routes: resolves the store or answers 404. Sets `req.tenant`. */
 @Injectable()

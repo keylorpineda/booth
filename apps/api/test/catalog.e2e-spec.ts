@@ -11,13 +11,13 @@ import {
   productSchema,
 } from '@booth/shared';
 
+import { MAX_IMAGE_BYTES } from '../src/media/image-file';
+import { MEDIA_STORAGE } from '../src/media/media-storage';
+import { PrismaService } from '../src/prisma/prisma.service';
 import { createTestApp } from './utils/create-test-app';
 import { resetDatabase } from './utils/database';
 import { FakeMediaStorage, PDF, PNG } from './utils/fake-media-storage';
 import { createOwnerWithStore, type TestStoreOwner } from './utils/stores';
-import { MAX_IMAGE_BYTES } from '../src/media/image-file';
-import { MEDIA_STORAGE } from '../src/media/media-storage';
-import { PrismaService } from '../src/prisma/prisma.service';
 
 describe('catalog', () => {
   let app: INestApplication<App>;

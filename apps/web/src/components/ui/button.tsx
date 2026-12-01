@@ -2,9 +2,9 @@ import { cva, type VariantProps } from 'class-variance-authority';
 import { type HTMLMotionProps, m } from 'motion/react';
 import { type ReactNode, type Ref } from 'react';
 
-import { Spinner } from './spinner';
 import { cn } from '../../lib/cn';
 import { pressable } from '../../lib/motion';
+import { Spinner } from './spinner';
 
 export const buttonVariants = cva(
   'inline-flex select-none items-center justify-center gap-2 rounded-control font-semibold transition-colors disabled:pointer-events-none disabled:opacity-50',

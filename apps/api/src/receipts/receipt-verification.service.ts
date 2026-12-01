@@ -2,9 +2,9 @@ import { Injectable, Logger } from '@nestjs/common';
 
 import { type ReceiptExtractionResult, type ReceiptVerificationStatus } from '@booth/shared';
 
-import { ReceiptExtractorService } from './receipt-extractor.service';
 import { type ReceiptVerification } from '../generated/prisma/client';
 import { PrismaService } from '../prisma/prisma.service';
+import { ReceiptExtractorService } from './receipt-extractor.service';
 
 export interface VerifyReceiptResult {
   status: ReceiptVerificationStatus;

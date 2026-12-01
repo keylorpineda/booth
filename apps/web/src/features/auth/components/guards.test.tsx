@@ -4,10 +4,10 @@ import { beforeEach, describe, expect, it } from 'vitest';
 
 import { type Session } from '@booth/shared';
 
+import { type SessionStatus, useSessionStore } from '../session-store';
 import { GuestOnly } from './guest-only';
 import { RequireSession } from './require-session';
 import { RequireStore } from './require-store';
-import { type SessionStatus, useSessionStore } from '../session-store';
 
 function Here() {
   const location = useLocation();

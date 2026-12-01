@@ -1,7 +1,7 @@
 import { Navigate, Outlet, useLocation } from 'react-router';
 
-import { SessionLoading } from './session-loading';
 import { useSessionBootstrap } from '../use-session-bootstrap';
+import { SessionLoading } from './session-loading';
 
 /** Owner routes: signed-out visitors go to sign in and come back afterwards. */
 export function RequireSession() {

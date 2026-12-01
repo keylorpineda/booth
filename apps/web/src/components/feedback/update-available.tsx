@@ -2,10 +2,10 @@ import { RotateCw } from 'lucide-react';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { StatusScreen } from './status-screen';
 import { reloadOnce } from '../../lib/stale-deploy';
 import { StoreSignIllustration } from '../illustrations/store-sign';
 import { Button } from '../ui/button';
+import { StatusScreen } from './status-screen';
 
 /**
  * Shown when a page chunk is gone after a deploy. Reloads by itself once; the button covers the

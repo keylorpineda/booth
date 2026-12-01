@@ -3,9 +3,9 @@ import { LazyMotion, MotionConfig } from 'motion/react';
 import { lazy, Suspense, useState } from 'react';
 import { RouterProvider } from 'react-router';
 
-import { router } from './router';
 import { useColorScheme } from '../lib/color-scheme';
 import { createQueryClient } from '../lib/query-client';
+import { router } from './router';
 
 /** Toasts are only needed after an interaction; keep sonner out of the first-load bundle. */
 const Toaster = lazy(() => import('sonner').then((module) => ({ default: module.Toaster })));

@@ -5,13 +5,13 @@ import { toast } from 'sonner';
 
 import { IMAGE_ACCEPT, MAX_PRODUCT_IMAGES, type Product } from '@booth/shared';
 
-import { checkImageFiles } from './image-files';
-import { ImageTile } from './image-tile';
-import { useProductImages } from './images-api';
 import { ConfirmDialog } from '../../../components/ui/confirm-dialog';
 import { useErrorMessage } from '../../../hooks/use-error-message';
 import { moveItem } from '../../../lib/move-item';
 import { useCanWrite } from '../../auth/use-can-write';
+import { checkImageFiles } from './image-files';
+import { ImageTile } from './image-tile';
+import { useProductImages } from './images-api';
 
 /** Product photos: upload several at once, reorder (first = cover) and delete. */
 export function ProductImages({ product }: { product: Product }) {

@@ -4,8 +4,6 @@ import { toast } from 'sonner';
 
 import { type DeliveryZone } from '@booth/shared';
 
-import { useDeliveryZoneMutations } from './api';
-import { ZoneEditor } from './zone-editor';
 import { ConfirmDialog } from '../../../components/ui/confirm-dialog';
 import { Switch } from '../../../components/ui/switch';
 import { useErrorMessage } from '../../../hooks/use-error-message';
@@ -13,6 +11,8 @@ import { cn } from '../../../lib/cn';
 import { useCanWrite } from '../../auth/use-can-write';
 import { CategoryRowActions } from '../../catalog-admin/categories/category-row-actions';
 import { useOwnerMoney } from '../../dashboard/use-owner-money';
+import { useDeliveryZoneMutations } from './api';
+import { ZoneEditor } from './zone-editor';
 
 interface ZoneRowProps {
   zone: DeliveryZone;

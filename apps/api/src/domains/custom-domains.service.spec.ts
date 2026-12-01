@@ -1,6 +1,6 @@
+import { type PrismaService } from '../prisma/prisma.service';
 import { CustomDomainsService } from './custom-domains.service';
 import { type DnsVerificationService } from './dns-verification.service';
-import { type PrismaService } from '../prisma/prisma.service';
 
 describe('CustomDomainsService', () => {
   let service: CustomDomainsService;

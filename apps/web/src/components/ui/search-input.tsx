@@ -2,8 +2,8 @@ import { Search, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
-import { Input } from './input';
 import { useDebouncedValue } from '../../hooks/use-debounced-value';
+import { Input } from './input';
 
 interface SearchInputProps {
   value: string;

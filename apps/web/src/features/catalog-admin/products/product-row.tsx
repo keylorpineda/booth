@@ -4,10 +4,10 @@ import { Link } from 'react-router';
 
 import { type Product } from '@booth/shared';
 
-import { productBadges } from './product-status';
-import { ProductThumb } from './product-thumb';
 import { Badge } from '../../../components/ui/badge';
 import { cn } from '../../../lib/cn';
+import { productBadges } from './product-status';
+import { ProductThumb } from './product-thumb';
 
 interface ProductRowProps {
   product: Product;

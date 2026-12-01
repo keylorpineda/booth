@@ -6,15 +6,6 @@ import { toast } from 'sonner';
 
 import { APP_LOCALES, type Store } from '@booth/shared';
 
-import {
-  buildCurrencyOptions,
-  buildTimeZoneOptions,
-  type LocalizationForm,
-  type LocalizationFormInput,
-  localizationFormSchema,
-  toLocalizationForm,
-  toLocalizationUpdate,
-} from './localization-form';
 import { Button } from '../../../components/ui/button';
 import { Combobox } from '../../../components/ui/combobox';
 import { Field } from '../../../components/ui/field';
@@ -24,6 +15,15 @@ import { useFormError } from '../../../hooks/use-form-error';
 import { useCanWrite } from '../../auth/use-can-write';
 import { CountrySelect } from '../../onboarding/components/country-select';
 import { useUpdateStoreMutation } from '../profile/api';
+import {
+  buildCurrencyOptions,
+  buildTimeZoneOptions,
+  type LocalizationForm,
+  type LocalizationFormInput,
+  localizationFormSchema,
+  toLocalizationForm,
+  toLocalizationUpdate,
+} from './localization-form';
 
 export function LocalizationCard({ store }: { store: Store }) {
   const { t, i18n } = useTranslation();

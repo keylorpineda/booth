@@ -3,9 +3,9 @@ import { useTranslation } from 'react-i18next';
 
 import { toWhatsAppNumber, type OwnerOrder } from '@booth/shared';
 
-import { DetailCard } from './detail-card';
 import { buttonVariants } from '../../../components/ui/button';
 import { cn } from '../../../lib/cn';
+import { DetailCard } from './detail-card';
 
 /** Who ordered, with one tap to write or call them. */
 export function CustomerCard({ order }: { order: OwnerOrder }) {

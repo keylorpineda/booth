@@ -1,9 +1,9 @@
 import { z } from 'zod';
 
-import { quoteRequestSchema } from './quote';
-import { orderStatusSchema } from './status';
 import { appLocaleSchema } from '../countries/locale-schema';
 import { e164PhoneSchema } from '../phone/phone';
+import { quoteRequestSchema } from './quote';
+import { orderStatusSchema } from './status';
 
 export const paymentChoiceSchema = z.discriminatedUnion('type', [
   z.object({ type: z.literal('CASH') }),

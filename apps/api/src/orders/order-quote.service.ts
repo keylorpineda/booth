@@ -2,8 +2,8 @@ import { Injectable } from '@nestjs/common';
 
 import { type Quote, type QuoteRequest } from '@booth/shared';
 
-import { OrderPricingService } from './order-pricing.service';
 import { PrismaService } from '../prisma/prisma.service';
+import { OrderPricingService } from './order-pricing.service';
 
 /** Cart preview with server prices. Read-only: nothing is reserved. */
 @Injectable()
