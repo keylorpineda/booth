@@ -9,11 +9,11 @@ import {
   type PublicInvitationInfo,
 } from '@booth/shared';
 
-import { InvitationsService } from './invitations.service';
 import { Public } from '../auth/decorators/public.decorator';
 import { setRefreshCookie } from '../auth/refresh-cookie';
 import { RateLimit } from '../common/rate-limit/rate-limit.decorator';
 import { ApiZodBody, ZodBody } from '../common/validation/zod.decorators';
+import { InvitationsService } from './invitations.service';
 
 @ApiTags('invitations')
 @Public()

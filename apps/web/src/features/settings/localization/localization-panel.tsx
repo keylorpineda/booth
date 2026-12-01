@@ -1,7 +1,7 @@
 import { type Store } from '@booth/shared';
 
-import { LocalizationCard } from './localization-card';
 import { PrivacyCard } from '../privacy/privacy-card';
+import { LocalizationCard } from './localization-card';
 
 export function LocalizationPanel({ store }: { store: Store }) {
   return (

@@ -1,8 +1,8 @@
 import { Inject, Injectable } from '@nestjs/common';
 import { type Request } from 'express';
 
-import { type Tenant, TENANT_RESOLVERS, type TenantResolver } from './tenant-resolver';
 import { PrismaService } from '../prisma/prisma.service';
+import { type Tenant, TENANT_RESOLVERS, type TenantResolver } from './tenant-resolver';
 
 @Injectable()
 export class TenantService {

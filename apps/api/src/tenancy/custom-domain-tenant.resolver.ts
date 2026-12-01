@@ -1,8 +1,8 @@
 import { Injectable, Optional } from '@nestjs/common';
 import { type Request } from 'express';
 
-import { type TenantResolver } from './tenant-resolver';
 import { PrismaService } from '../prisma/prisma.service';
+import { type TenantResolver } from './tenant-resolver';
 
 /**
  * Resolves tenant slugs from verified, active custom domains (e.g. `tienda.com`).

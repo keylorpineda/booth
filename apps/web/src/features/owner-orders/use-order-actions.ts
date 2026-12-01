@@ -7,8 +7,8 @@ import {
   receiptUrlSchema,
 } from '@booth/shared';
 
-import { orderKeys } from './api';
 import { ownerApi } from '../auth/owner-api';
+import { orderKeys } from './api';
 
 /**
  * Order mutations. The API answers with the updated order: it goes straight into the detail cache

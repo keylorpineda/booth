@@ -1,8 +1,8 @@
 import { type ReceiptExtractionResult } from '@booth/shared';
 
+import { type PrismaService } from '../prisma/prisma.service';
 import { type ReceiptExtractorService } from './receipt-extractor.service';
 import { ReceiptVerificationService } from './receipt-verification.service';
-import { type PrismaService } from '../prisma/prisma.service';
 
 describe('ReceiptVerificationService', () => {
   const baseOrder = {

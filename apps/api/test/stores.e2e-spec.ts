@@ -4,11 +4,11 @@ import { type App } from 'supertest/types';
 
 import { apiErrorSchema, sessionSchema, storeSchema } from '@booth/shared';
 
+import { PrismaService } from '../src/prisma/prisma.service';
 import { TenantTestController } from './fixtures/tenant-test.controller';
 import { bearer, registerOwner, type TestOwner } from './utils/auth';
 import { createTestApp } from './utils/create-test-app';
 import { resetDatabase } from './utils/database';
-import { PrismaService } from '../src/prisma/prisma.service';
 
 describe('store onboarding', () => {
   let app: INestApplication<App>;

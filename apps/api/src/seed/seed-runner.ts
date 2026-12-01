@@ -8,10 +8,10 @@ import {
   toMinor,
 } from '@booth/shared';
 
+import { type PrismaClient } from '../generated/prisma/client';
 import { CAFE_SEED } from './cafe-seed';
 import { PANADERIA_SEED } from './panaderia-seed';
 import { type DemoOrderSeed, type DemoProductSeed, type DemoStoreSeed } from './seed-types';
-import { type PrismaClient } from '../generated/prisma/client';
 
 export const DEMO_PASSWORD = 'Demo1234!';
 export const DEMO_STORES: readonly DemoStoreSeed[] = [PANADERIA_SEED, CAFE_SEED];

@@ -5,12 +5,12 @@ import { toast } from 'sonner';
 
 import { IMAGE_ACCEPT, IMAGE_MAX_BYTES, type Store, type StoreImageKind } from '@booth/shared';
 
-import { useStoreImageMutation } from './api';
 import { Button } from '../../../components/ui/button';
 import { ConfirmDialog } from '../../../components/ui/confirm-dialog';
 import { useErrorMessage } from '../../../hooks/use-error-message';
 import { cn } from '../../../lib/cn';
 import { useCanWrite } from '../../auth/use-can-write';
+import { useStoreImageMutation } from './api';
 
 const ACCEPTED = new Set(IMAGE_ACCEPT.split(','));
 

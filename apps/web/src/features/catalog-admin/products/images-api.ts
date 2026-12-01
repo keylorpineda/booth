@@ -3,9 +3,9 @@ import { useState } from 'react';
 
 import { type Product, type ProductImage, productImageSchema } from '@booth/shared';
 
-import { productKeys } from './api';
 import { ownerApi } from '../../auth/owner-api';
 import { ownerUpload } from '../../auth/owner-upload';
+import { productKeys } from './api';
 
 const detailKey = (productId: string) => [...productKeys.all, 'detail', productId];
 

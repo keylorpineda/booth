@@ -1,14 +1,14 @@
 import { useTranslation } from 'react-i18next';
 import { toast } from 'sonner';
 
-import { useDeliveryZoneMutations, useDeliveryZones } from './api';
-import { NewZoneForm } from './new-zone-form';
-import { ZoneRow } from './zone-row';
 import { ErrorState } from '../../../components/feedback/error-state';
 import { Skeleton } from '../../../components/ui/skeleton';
 import { useErrorMessage } from '../../../hooks/use-error-message';
 import { moveItem } from '../../../lib/move-item';
 import { useOwnerLocale } from '../../dashboard/use-owner-money';
+import { useDeliveryZoneMutations, useDeliveryZones } from './api';
+import { NewZoneForm } from './new-zone-form';
+import { ZoneRow } from './zone-row';
 
 /** Delivery zones list, creation form and optimistic reordering. */
 export function DeliveryZonesCard({ currency }: { currency: string }) {

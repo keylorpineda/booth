@@ -2,11 +2,11 @@ import { AnimatePresence, m } from 'motion/react';
 import { Controller, type UseFormReturn, useWatch } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 
-import { type ProductForm } from './product-form';
 import { Field } from '../../../components/ui/field';
 import { Input } from '../../../components/ui/input';
 import { SwitchField } from '../../../components/ui/switch-field';
 import { useFormError } from '../../../hooks/use-form-error';
+import { type ProductForm } from './product-form';
 
 /** "Track stock" switch; the stock field appears only when it is on (made to order otherwise). */
 export function StockFields({ form }: { form: UseFormReturn<ProductForm> }) {

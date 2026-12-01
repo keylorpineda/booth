@@ -3,16 +3,16 @@ import { useTranslation } from 'react-i18next';
 import { Link, Outlet } from 'react-router';
 import { toast } from 'sonner';
 
-import { AccountMenu } from './account-menu';
-import { BottomNav } from './bottom-nav';
-import { DemoBanner } from './demo-banner';
-import { Sidebar } from './sidebar';
 import { Logo } from '../../../components/brand/logo';
 import { buttonVariants } from '../../../components/ui/button';
 import { useSessionStore } from '../../auth/session-store';
 import { AlertsToggle } from '../../notifications/components/alerts-toggle';
 import { useAlertsSetting } from '../../notifications/use-alerts-setting';
 import { useOrderAlerts } from '../../notifications/use-order-alerts';
+import { AccountMenu } from './account-menu';
+import { BottomNav } from './bottom-nav';
+import { DemoBanner } from './demo-banner';
+import { Sidebar } from './sidebar';
 
 /** Frame of every dashboard screen: sidebar from md up, bottom navigation on phones. */
 export function DashboardShell() {

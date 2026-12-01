@@ -4,8 +4,8 @@ import { useTranslation } from 'react-i18next';
 
 import { type OwnerOrder } from '@booth/shared';
 
-import { DetailCard } from './detail-card';
 import { fadeUp, staggerChildren } from '../../../lib/motion';
+import { DetailCard } from './detail-card';
 
 /** Notes the API writes itself, shown in the interface language. */
 const SYSTEM_NOTES: Record<string, string> = { Reactivated: 'orders.timeline.reactivatedNote' };

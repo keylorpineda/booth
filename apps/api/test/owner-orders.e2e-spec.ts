@@ -11,13 +11,13 @@ import {
   receiptUrlSchema,
 } from '@booth/shared';
 
+import { MEDIA_STORAGE } from '../src/media/media-storage';
+import { PrismaService } from '../src/prisma/prisma.service';
 import { createTestApp } from './utils/create-test-app';
 import { resetDatabase } from './utils/database';
 import { FakeMediaStorage, PDF } from './utils/fake-media-storage';
 import { orderBody, seedStorefront, type Storefront } from './utils/storefront';
 import { createOwnerWithStore, type TestStoreOwner } from './utils/stores';
-import { MEDIA_STORAGE } from '../src/media/media-storage';
-import { PrismaService } from '../src/prisma/prisma.service';
 
 describe('owner orders', () => {
   let app: INestApplication<App>;

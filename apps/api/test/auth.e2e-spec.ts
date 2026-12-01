@@ -4,10 +4,10 @@ import { type App } from 'supertest/types';
 
 import { apiErrorSchema, authResponseSchema, sessionSchema } from '@booth/shared';
 
+import { PrismaService } from '../src/prisma/prisma.service';
 import { bearer, refreshCookieOf, registerOwner, setCookieHeader } from './utils/auth';
 import { createTestApp } from './utils/create-test-app';
 import { resetDatabase } from './utils/database';
-import { PrismaService } from '../src/prisma/prisma.service';
 
 describe('auth', () => {
   let app: INestApplication<App>;

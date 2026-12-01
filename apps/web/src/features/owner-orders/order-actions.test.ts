@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { canChangePayment, soldOutItems, statusActions } from './order-actions';
 import { ApiError } from '../../lib/api-client';
+import { canChangePayment, soldOutItems, statusActions } from './order-actions';
 
 describe('statusActions', () => {
   it('offers only "complete" and "cancel" for a ready order', () => {

@@ -2,9 +2,9 @@ import { m } from 'motion/react';
 
 import { type PublicProduct } from '@booth/shared';
 
-import { ProductCard } from './product-card';
 import { staggerChildren } from '../../../lib/motion';
 import { type Cart } from '../../cart/use-cart';
+import { ProductCard } from './product-card';
 
 interface ProductSectionProps {
   id: string;

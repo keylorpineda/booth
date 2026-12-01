@@ -5,13 +5,6 @@ import { toast } from 'sonner';
 
 import { type Store } from '@booth/shared';
 
-import {
-  type PrivacyForm,
-  type PrivacyFormInput,
-  privacyFormSchema,
-  toPrivacyForm,
-  toPrivacyUpdate,
-} from './privacy-form';
 import { Badge } from '../../../components/ui/badge';
 import { Button } from '../../../components/ui/button';
 import { Field } from '../../../components/ui/field';
@@ -20,6 +13,13 @@ import { useErrorMessage } from '../../../hooks/use-error-message';
 import { useFormError } from '../../../hooks/use-form-error';
 import { useCanWrite } from '../../auth/use-can-write';
 import { useUpdateStoreMutation } from '../profile/api';
+import {
+  type PrivacyForm,
+  type PrivacyFormInput,
+  privacyFormSchema,
+  toPrivacyForm,
+  toPrivacyUpdate,
+} from './privacy-form';
 
 export function PrivacyCard({ store }: { store: Store }) {
   const { t } = useTranslation();

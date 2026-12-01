@@ -4,12 +4,6 @@ import { useTranslation } from 'react-i18next';
 
 import { findPreset, presetsForCountry, resolveAppLocale } from '@booth/shared';
 
-import {
-  emptyPaymentMethodForm,
-  type PaymentMethodForm as PaymentMethodValues,
-  type PaymentMethodFormInput,
-  paymentMethodFormSchema,
-} from './payment-method-form';
 import { Button } from '../../../components/ui/button';
 import { Field } from '../../../components/ui/field';
 import { Input } from '../../../components/ui/input';
@@ -17,6 +11,12 @@ import { Select } from '../../../components/ui/select';
 import { Textarea } from '../../../components/ui/textarea';
 import { useFormError } from '../../../hooks/use-form-error';
 import { useCanWrite } from '../../auth/use-can-write';
+import {
+  emptyPaymentMethodForm,
+  type PaymentMethodForm as PaymentMethodValues,
+  type PaymentMethodFormInput,
+  paymentMethodFormSchema,
+} from './payment-method-form';
 
 interface PaymentMethodFormViewProps {
   country: string;

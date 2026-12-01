@@ -4,11 +4,11 @@ import { type App } from 'supertest/types';
 
 import { type AuthResponse, authResponseSchema, storeInvitationSchema } from '@booth/shared';
 
+import { PrismaService } from '../src/prisma/prisma.service';
 import { bearer } from './utils/auth';
 import { createTestApp } from './utils/create-test-app';
 import { resetDatabase } from './utils/database';
 import { createOwnerWithStore, type TestStoreOwner } from './utils/stores';
-import { PrismaService } from '../src/prisma/prisma.service';
 
 describe('role-based access control (RBAC) and team memberships', () => {
   let app: INestApplication<App>;

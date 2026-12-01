@@ -2,8 +2,8 @@ import { keepPreviousData, useInfiniteQuery, useQuery } from '@tanstack/react-qu
 
 import { ownerOrderSchema, ownerOrderSummarySchema, paginatedSchema } from '@booth/shared';
 
-import { type OrderFilters, toApiQuery } from './order-filters';
 import { ownerApi } from '../auth/owner-api';
+import { type OrderFilters, toApiQuery } from './order-filters';
 
 const pageSchema = paginatedSchema(ownerOrderSummarySchema);
 

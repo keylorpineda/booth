@@ -3,11 +3,11 @@ import { useTranslation } from 'react-i18next';
 
 import { type OwnerOrder } from '@booth/shared';
 
+import { useOrderActions } from '../use-order-actions';
 import { DetailCard } from './detail-card';
 import { PaymentActions } from './payment-actions';
 import { ReactivateAction } from './reactivate-action';
 import { StatusActions } from './status-actions';
-import { useOrderActions } from '../use-order-actions';
 
 /** Everything the owner can do with the order, in the order they usually do it. */
 export function OrderActionsCard({ order }: { order: OwnerOrder }) {

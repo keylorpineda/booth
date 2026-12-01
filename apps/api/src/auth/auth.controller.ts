@@ -11,6 +11,8 @@ import {
   type Session,
 } from '@booth/shared';
 
+import { RateLimit } from '../common/rate-limit/rate-limit.decorator';
+import { ApiZodBody, ZodBody } from '../common/validation/zod.decorators';
 import { type AuthContext } from './auth-context';
 import { AuthService, type AuthResult } from './auth.service';
 import { CurrentUser } from './decorators/current-user.decorator';
@@ -22,8 +24,6 @@ import {
   setRefreshCookie,
 } from './refresh-cookie';
 import { type ClientInfo } from './refresh-token.service';
-import { RateLimit } from '../common/rate-limit/rate-limit.decorator';
-import { ApiZodBody, ZodBody } from '../common/validation/zod.decorators';
 
 @ApiTags('auth')
 @Controller('auth')

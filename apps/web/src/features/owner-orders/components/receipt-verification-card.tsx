@@ -12,8 +12,6 @@ import { toast } from 'sonner';
 
 import { type OwnerOrder } from '@booth/shared';
 
-import { DetailCard } from './detail-card';
-import { ReceiptVerificationBadge } from './receipt-verification-badge';
 import { Badge } from '../../../components/ui/badge';
 import { Button } from '../../../components/ui/button';
 import { useErrorMessage } from '../../../hooks/use-error-message';
@@ -21,6 +19,8 @@ import { cn } from '../../../lib/cn';
 import { useCanWrite } from '../../auth/use-can-write';
 import { canChangePayment } from '../order-actions';
 import { useOrderActions } from '../use-order-actions';
+import { DetailCard } from './detail-card';
+import { ReceiptVerificationBadge } from './receipt-verification-badge';
 
 interface ReceiptVerificationCardProps {
   order: OwnerOrder;

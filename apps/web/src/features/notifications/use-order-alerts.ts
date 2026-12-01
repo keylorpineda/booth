@@ -6,10 +6,10 @@ import { toast } from 'sonner';
 
 import { ACTIVE_ORDER_STATUSES, ownerOrderSummarySchema, paginatedSchema } from '@booth/shared';
 
-import { type OrderAlert, orderAlerts, type OrderSnapshot, snapshotOf } from './order-alerts';
-import { type AlertsSetting } from './use-alerts-setting';
 import { ownerApi } from '../auth/owner-api';
 import { useOwnerMoney } from '../dashboard/use-owner-money';
+import { type OrderAlert, orderAlerts, type OrderSnapshot, snapshotOf } from './order-alerts';
+import { type AlertsSetting } from './use-alerts-setting';
 
 const CHECK_MS = 30_000;
 const pageSchema = paginatedSchema(ownerOrderSummarySchema);

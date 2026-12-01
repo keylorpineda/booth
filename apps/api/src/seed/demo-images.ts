@@ -1,5 +1,5 @@
-import { DEMO_COVER_PHOTOS, DEMO_PRODUCT_PHOTOS } from './demo-photos';
 import { type PrismaClient } from '../generated/prisma/client';
+import { DEMO_COVER_PHOTOS, DEMO_PRODUCT_PHOTOS } from './demo-photos';
 
 /**
  * Points every demo product at its photo and every demo store at its cover. The files already live

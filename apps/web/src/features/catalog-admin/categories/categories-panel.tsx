@@ -1,13 +1,13 @@
 import { useTranslation } from 'react-i18next';
 import { toast } from 'sonner';
 
-import { useCategories, useCategoryMutations } from './api';
-import { CategoryRow } from './category-row';
-import { NewCategoryForm } from './new-category-form';
 import { ErrorState } from '../../../components/feedback/error-state';
 import { Skeleton } from '../../../components/ui/skeleton';
 import { useErrorMessage } from '../../../hooks/use-error-message';
 import { moveItem } from '../../../lib/move-item';
+import { useCategories, useCategoryMutations } from './api';
+import { CategoryRow } from './category-row';
+import { NewCategoryForm } from './new-category-form';
 
 /** Categories become the tabs of the storefront, in this order. */
 export function CategoriesPanel() {

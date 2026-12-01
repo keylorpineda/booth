@@ -1,5 +1,5 @@
-import { ReceiptExtractorService } from './receipt-extractor.service';
 import { type AppConfig } from '../config/app-config';
+import { ReceiptExtractorService } from './receipt-extractor.service';
 
 describe('ReceiptExtractorService', () => {
   const mockConfig = (apiKey: string | null = 'test-gemini-key'): AppConfig =>

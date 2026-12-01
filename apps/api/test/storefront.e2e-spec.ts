@@ -10,13 +10,13 @@ import {
   quoteSchema,
 } from '@booth/shared';
 
+import { MEDIA_STORAGE } from '../src/media/media-storage';
+import { PrismaService } from '../src/prisma/prisma.service';
 import { createTestApp } from './utils/create-test-app';
 import { resetDatabase } from './utils/database';
 import { FakeMediaStorage } from './utils/fake-media-storage';
 import { seedStorefront, type Storefront } from './utils/storefront';
 import { createOwnerWithStore } from './utils/stores';
-import { MEDIA_STORAGE } from '../src/media/media-storage';
-import { PrismaService } from '../src/prisma/prisma.service';
 
 describe('public storefront', () => {
   let app: INestApplication<App>;

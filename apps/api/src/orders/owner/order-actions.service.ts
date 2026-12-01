@@ -9,7 +9,6 @@ import {
   type UpdatePaymentStatusInput,
 } from '@booth/shared';
 
-import { OwnerOrdersService } from './owner-orders.service';
 import { AppException } from '../../common/errors/app.exception';
 import { notFound } from '../../common/errors/not-found';
 import { type AppConfig } from '../../config/app-config';
@@ -23,6 +22,7 @@ import { type Db } from '../../prisma/prisma-tx';
 import { PrismaService } from '../../prisma/prisma.service';
 import { OrderExpirationService } from '../order-expiration.service';
 import { StockService } from '../stock.service';
+import { OwnerOrdersService } from './owner-orders.service';
 
 const MINUTE_MS = 60_000;
 

@@ -1,8 +1,8 @@
 import { type ComponentProps } from 'react';
 
-import { Input } from './input';
 import { cn } from '../../lib/cn';
 import { currencySymbol, formatMoneyInput, parseMoneyInput } from '../../lib/money-input';
+import { Input } from './input';
 
 type MoneyInputProps = Omit<ComponentProps<'input'>, 'value' | 'onChange' | 'type'> & {
   /** The text the person typed; forms convert it with `parseMoneyInput` (never floats). */

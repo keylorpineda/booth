@@ -7,9 +7,9 @@ import {
   type RegisterInput,
 } from '@booth/shared';
 
+import { api } from '../../lib/api-client';
 import { endSession } from './session';
 import { useSessionStore } from './session-store';
-import { api } from '../../lib/api-client';
 
 function useAuthMutation<T>(path: string) {
   return useMutation({

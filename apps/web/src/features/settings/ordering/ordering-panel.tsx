@@ -1,7 +1,7 @@
 import { type Store } from '@booth/shared';
 
-import { OrderingOptionsCard } from './ordering-options-card';
 import { DeliveryZonesCard } from '../delivery-zones/delivery-zones-card';
+import { OrderingOptionsCard } from './ordering-options-card';
 
 export function OrderingPanel({ store }: { store: Store }) {
   return (

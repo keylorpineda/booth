@@ -5,10 +5,6 @@ import { toast } from 'sonner';
 
 import { presetsForCountry, type Store } from '@booth/shared';
 
-import { usePaymentMethodMutations, usePaymentMethods } from './api';
-import { emptyPaymentMethodForm, toPaymentMethodInput } from './payment-method-form';
-import { PaymentMethodFormView } from './payment-method-form-view';
-import { PaymentMethodRow } from './payment-method-row';
 import { ErrorState } from '../../../components/feedback/error-state';
 import { Button } from '../../../components/ui/button';
 import { Skeleton } from '../../../components/ui/skeleton';
@@ -17,6 +13,10 @@ import { useErrorMessage } from '../../../hooks/use-error-message';
 import { moveItem } from '../../../lib/move-item';
 import { useCanWrite } from '../../auth/use-can-write';
 import { useUpdateStoreMutation } from '../profile/api';
+import { usePaymentMethodMutations, usePaymentMethods } from './api';
+import { emptyPaymentMethodForm, toPaymentMethodInput } from './payment-method-form';
+import { PaymentMethodFormView } from './payment-method-form-view';
+import { PaymentMethodRow } from './payment-method-row';
 
 /** Cash toggle + transfer payment methods with country presets, reorder and delete. */
 export function PaymentMethodsPanel({ store }: { store: Store }) {

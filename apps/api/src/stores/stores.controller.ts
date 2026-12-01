@@ -13,8 +13,6 @@ import {
   updateStoreSchema,
 } from '@booth/shared';
 
-import { StoreBrandingService } from './store-branding.service';
-import { StoresService } from './stores.service';
 import { type AuthContext } from '../auth/auth-context';
 import { CurrentStore } from '../auth/decorators/current-store.decorator';
 import { CurrentUser } from '../auth/decorators/current-user.decorator';
@@ -23,6 +21,8 @@ import { ApiZodBody, ZodBody, ZodParam, ZodQuery } from '../common/validation/zo
 import { assertImageFile } from '../media/image-file';
 import { ImageUpload } from '../media/image-upload.decorator';
 import { CrossStore } from '../prisma/cross-store.decorator';
+import { StoreBrandingService } from './store-branding.service';
+import { StoresService } from './stores.service';
 
 const imageKindParam = ApiParam({ name: 'kind', enum: storeImageKindSchema.options });
 

@@ -2,8 +2,8 @@ import { render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router';
 import { describe, expect, it } from 'vitest';
 
-import { NotFoundState } from './not-found-state';
 import { NotFoundPage } from '../../pages/not-found-page';
+import { NotFoundState } from './not-found-state';
 
 describe('NotFoundState', () => {
   it('names what is missing and offers the given way forward', () => {

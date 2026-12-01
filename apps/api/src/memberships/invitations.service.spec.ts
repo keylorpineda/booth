@@ -1,10 +1,10 @@
 import { HttpStatus } from '@nestjs/common';
 
-import { InvitationsService } from './invitations.service';
 import { type AccessTokenService } from '../auth/access-token.service';
 import { type PasswordService } from '../auth/password.service';
 import { type RefreshTokenService } from '../auth/refresh-token.service';
 import { type PrismaService } from '../prisma/prisma.service';
+import { InvitationsService } from './invitations.service';
 
 describe('InvitationsService', () => {
   let service: InvitationsService;

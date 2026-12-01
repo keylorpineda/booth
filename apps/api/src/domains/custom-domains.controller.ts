@@ -7,10 +7,10 @@ import {
   type CustomDomain,
 } from '@booth/shared';
 
-import { CustomDomainsService } from './custom-domains.service';
 import { CurrentStore } from '../auth/decorators/current-store.decorator';
 import { Roles } from '../auth/decorators/roles.decorator';
 import { ApiZodBody, ZodBody } from '../common/validation/zod.decorators';
+import { CustomDomainsService } from './custom-domains.service';
 
 @ApiTags('settings')
 @ApiBearerAuth()

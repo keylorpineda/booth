@@ -8,13 +8,13 @@ import {
   type UpdateProductInput,
 } from '@booth/shared';
 
-import { imagesInOrder, toProductDto } from './product.mapper';
 import { AppException } from '../../common/errors/app.exception';
 import { notFound } from '../../common/errors/not-found';
 import { definedOnly } from '../../common/utils/defined-only';
 import { type Prisma } from '../../generated/prisma/client';
 import { MEDIA_STORAGE, type MediaStorage } from '../../media/media-storage';
 import { PrismaService } from '../../prisma/prisma.service';
+import { imagesInOrder, toProductDto } from './product.mapper';
 
 /** Every query is scoped by the caller's storeId (from the auth context, never the request). */
 @Injectable()

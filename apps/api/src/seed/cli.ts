@@ -3,8 +3,8 @@ import path from 'node:path';
 
 import { PrismaPg } from '@prisma/adapter-pg';
 
-import { seedDemoData } from './seed-runner';
 import { PrismaClient } from '../generated/prisma/client';
+import { seedDemoData } from './seed-runner';
 
 const envFile = path.join(process.cwd(), '.env');
 if (existsSync(envFile)) process.loadEnvFile(envFile);

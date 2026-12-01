@@ -1,7 +1,7 @@
 import { HttpStatus } from '@nestjs/common';
 
-import { assertImageFile, detectImageType, MAX_IMAGE_BYTES } from './image-file';
 import { AppException } from '../common/errors/app.exception';
+import { assertImageFile, detectImageType, MAX_IMAGE_BYTES } from './image-file';
 
 const bytes = (...values: number[]) => Buffer.from(values);
 const text = (value: string) => Buffer.from(value, 'latin1');

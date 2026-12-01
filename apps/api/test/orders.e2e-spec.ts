@@ -4,13 +4,13 @@ import { type App } from 'supertest/types';
 
 import { apiErrorSchema, localTime, orderCreatedSchema } from '@booth/shared';
 
+import { MEDIA_STORAGE } from '../src/media/media-storage';
+import { PrismaService } from '../src/prisma/prisma.service';
 import { createTestApp } from './utils/create-test-app';
 import { resetDatabase } from './utils/database';
 import { FakeMediaStorage } from './utils/fake-media-storage';
 import { orderBody, seedStorefront, type Storefront } from './utils/storefront';
 import { createOwnerWithStore } from './utils/stores';
-import { MEDIA_STORAGE } from '../src/media/media-storage';
-import { PrismaService } from '../src/prisma/prisma.service';
 
 describe('checkout and stock reservation', () => {
   let app: INestApplication<App>;
