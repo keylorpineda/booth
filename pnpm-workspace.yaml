@@ -18,3 +18,7 @@ overrides:
   body-parser@>=2.0.0 <2.4.0: ^2.4.0 # via express (@nestjs/platform-express)
   multer@>=2.0.0 <2.5.0: ^2.5.0 # via @nestjs/platform-express
   effect@<=3.22.0: ^3.22.1 # via @hookform/resolvers
+  fast-uri@>=3.0.0 <3.1.9: ^3.1.9 # via ajv (@hookform/resolvers)
+  glob@>=9.0.0 <14.0.6: ^14.0.6 # dev tooling only (jest)
+  minimatch@>=7.0.0 <11.0.10: ^11.0.10 # dev tooling only
+  cross-spawn@>=7.0.0 <7.1.1: ^7.1.1 # dev tooling only (eslint), Windows command injection
