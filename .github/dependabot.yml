@@ -27,6 +27,10 @@ updates:
       # Node types follow the runtime major (Node 24)
       - dependency-name: '@types/node'
         update-types: [version-update:semver-major]
+      # 8.74+ adds no-unsafe-class-instance-assignment to the strict preset, which flags NestJS
+      # bootstrap options (a class Nest declares but does not export). Remove once fixed upstream.
+      - dependency-name: typescript-eslint
+        versions: ['>=8.74.0']
 
   - package-ecosystem: github-actions
     directory: /
