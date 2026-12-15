@@ -4,6 +4,7 @@ import { Controller, type UseFormReturn } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 
 import { Checkbox } from '../../../components/ui/checkbox';
+import { focusCentered } from '../../../lib/focus-centered';
 import { useStoreContext } from '../../storefront/store-context';
 import { type CheckoutForm } from '../checkout-form';
 import { useFieldError } from '../use-field-error';
@@ -24,6 +25,15 @@ export function PrivacyConsent({ form }: { form: UseFormReturn<CheckoutForm> }) 
         render={({ field }) => (
           <Checkbox
             id={id}
+            ref={(element) => {
+              field.ref(
+                element && {
+                  focus: () => {
+                    focusCentered(element);
+                  },
+                },
+              );
+            }}
             checked={field.value}
             onCheckedChange={field.onChange}
             aria-invalid={Boolean(error)}

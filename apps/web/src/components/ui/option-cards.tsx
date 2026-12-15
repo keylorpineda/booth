@@ -1,8 +1,9 @@
 import { m } from 'motion/react';
 import { RadioGroup } from 'radix-ui';
-import { type ReactNode, useId } from 'react';
+import { type ReactNode, type Ref, useId, useImperativeHandle, useRef } from 'react';
 
 import { cn } from '../../lib/cn';
+import { focusCentered } from '../../lib/focus-centered';
 import { spring } from '../../lib/motion';
 
 export interface OptionCard {
@@ -26,6 +27,12 @@ interface OptionCardsProps {
   className?: string;
   'aria-invalid'?: boolean;
   'aria-describedby'?: string;
+  /** `focus()` moves to the selected card (or the first): pass react-hook-form's `field.ref`. */
+  ref?: Ref<OptionCardsHandle>;
+}
+
+export interface OptionCardsHandle {
+  focus: () => void;
 }
 
 /** Radio group drawn as tappable cards; the selection ring glides between options. */
@@ -37,12 +44,25 @@ export function OptionCards({
   label,
   id,
   className,
+  ref,
   ...aria
 }: OptionCardsProps) {
   const baseId = useId();
+  const rootRef = useRef<HTMLDivElement>(null);
+
+  useImperativeHandle(ref, () => ({
+    focus() {
+      const root = rootRef.current;
+      const target =
+        root?.querySelector<HTMLElement>('[role="radio"][data-state="checked"]') ??
+        root?.querySelector<HTMLElement>('[role="radio"]');
+      if (target) focusCentered(target);
+    },
+  }));
 
   return (
     <RadioGroup.Root
+      ref={rootRef}
       id={id}
       aria-label={label}
       value={value ?? ''}
