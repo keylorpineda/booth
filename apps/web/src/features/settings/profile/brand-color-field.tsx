@@ -49,7 +49,7 @@ export function BrandColorField({
               onChange={(event) => {
                 onChange(event.target.value.toUpperCase());
               }}
-              className="size-11 shrink-0 cursor-pointer rounded-control border border-line bg-surface p-1 disabled:cursor-not-allowed disabled:opacity-50"
+              className="size-11 shrink-0 cursor-pointer rounded-control border border-line-control bg-surface p-1 disabled:cursor-not-allowed disabled:opacity-50"
             />
             <Input
               {...control}

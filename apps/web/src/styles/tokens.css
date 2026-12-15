@@ -14,6 +14,8 @@
   --ink-subtle: oklch(0.52 0.016 275); /* >= 4.5:1 on white (WCAG AA) */
   --line: oklch(0.925 0.006 275);
   --line-strong: oklch(0.86 0.01 275);
+  /* Borders that identify a control (inputs, checkboxes, option cards): >= 3:1 (WCAG 1.4.11). */
+  --line-control: oklch(0.64 0.016 275);
   --danger: oklch(0.55 0.2 25);
   --success: oklch(0.52 0.13 155);
   --warning: oklch(0.77 0.15 75);
@@ -63,6 +65,7 @@
     --ink-subtle: oklch(0.68 0.014 275);
     --line: oklch(0.28 0.02 275);
     --line-strong: oklch(0.36 0.024 275);
+    --line-control: oklch(0.54 0.02 275);
     --danger: oklch(0.7 0.17 25);
     --success: oklch(0.74 0.14 155);
     --warning-ink: oklch(0.83 0.14 80);
@@ -85,6 +88,7 @@
   --ink-subtle: oklch(0.68 0.014 275);
   --line: oklch(0.28 0.02 275);
   --line-strong: oklch(0.36 0.024 275);
+  --line-control: oklch(0.54 0.02 275);
   --danger: oklch(0.7 0.17 25);
   --success: oklch(0.74 0.14 155);
   --warning-ink: oklch(0.83 0.14 80);

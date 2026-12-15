@@ -34,6 +34,7 @@
   --color-ink-subtle: var(--ink-subtle);
   --color-line: var(--line);
   --color-line-strong: var(--line-strong);
+  --color-line-control: var(--line-control);
   --color-danger: var(--danger);
   --color-success: var(--success);
   --color-warning: var(--warning);
