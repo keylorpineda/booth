@@ -47,7 +47,7 @@ export function ProductCard({ product, cart, onOpen }: ProductCardProps) {
       <div className="flex min-w-0 flex-1 flex-col sm:px-4 sm:pb-4">
         <h3 className="line-clamp-2 leading-snug font-semibold">{product.name}</h3>
         {product.description ? (
-          <p className="mt-0.5 line-clamp-2 text-sm text-ink-muted">{product.description}</p>
+          <p className="mt-0.5 line-clamp-3 text-body text-ink-muted">{product.description}</p>
         ) : null}
         <div className="mt-auto flex items-end justify-between gap-2 pt-2">
           <div className="flex flex-col items-start gap-1">
