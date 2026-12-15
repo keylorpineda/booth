@@ -104,6 +104,20 @@
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
     }
+
+    /*
+     * A spinner frozen after one frame reads as a hang: it pulses its opacity instead (no
+     * movement). Same layer as the reset above, so the more specific selector wins.
+     */
+    .animate-spin {
+      animation: spinner-pulse 1.6s ease-in-out infinite !important;
+    }
+  }
+}
+
+@keyframes spinner-pulse {
+  50% {
+    opacity: 0.35;
   }
 }
 
