@@ -1,6 +1,6 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/inter';
-@import '@fontsource-variable/plus-jakarta-sans';
+@import '@fontsource-variable/bricolage-grotesque';
+@import '@fontsource-variable/figtree';
 @import './tokens.css';
 
 /*
@@ -23,8 +23,8 @@
  * re-themes everything inside it: that is how each store gets its own color.
  */
 @theme inline {
-  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
-  --font-display: 'Plus Jakarta Sans Variable', 'Inter Variable', ui-sans-serif, sans-serif;
+  --font-sans: 'Figtree Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Figtree Variable', ui-sans-serif, sans-serif;
 
   --color-surface: var(--surface);
   --color-surface-raised: var(--surface-raised);
@@ -80,7 +80,6 @@
 
   body {
     @apply bg-surface font-sans text-ink antialiased;
-    font-feature-settings: 'cv11', 'ss01';
   }
 
   h1,
@@ -122,6 +121,11 @@
 }
 
 @layer utilities {
+  /* The scalloped hem of a market-stall awning, Booth's signature shape (same as the logo). */
+  .awning-hem {
+    mask: radial-gradient(12px at 12px 0, #000 98%, transparent) 0 0 / 24px 100% repeat-x;
+  }
+
   /* Content stays clear of the iPhone home indicator. */
   .pb-safe {
     padding-bottom: max(1rem, env(safe-area-inset-bottom));
