@@ -223,8 +223,8 @@
     "loginSubtitle": "Gestiona tus pedidos y tu catálogo.",
     "registerTitle": "Crea tu tienda",
     "registerSubtitle": "Gratis y en dos minutos.",
-    "noAccount": "¿No tienes cuenta? <link>Crea una</link>",
-    "haveAccount": "¿Ya tienes cuenta? <link>Inicia sesión</link>",
+    "noAccount": "¿No tienes cuenta? <action>Crea una</action>",
+    "haveAccount": "¿Ya tienes cuenta? <action>Inicia sesión</action>",
     "restoring": "Recuperando tu sesión…",
     "sessionExpired": "Tu sesión expiró. Vuelve a iniciar sesión para seguir."
   },
