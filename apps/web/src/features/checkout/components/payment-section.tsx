@@ -47,6 +47,7 @@ export function PaymentSection({ form }: { form: UseFormReturn<CheckoutForm> }) 
                 {...control}
                 name="payment"
                 options={options}
+                ref={field.ref}
                 value={field.value}
                 onValueChange={field.onChange}
               />

@@ -52,6 +52,7 @@ export function FulfillmentSection({ form }: { form: UseFormReturn<CheckoutForm>
             name="fulfillment"
             label={t('checkout.fulfillment')}
             options={options}
+            ref={field.ref}
             value={field.value}
             onValueChange={field.onChange}
           />
@@ -74,6 +75,7 @@ export function FulfillmentSection({ form }: { form: UseFormReturn<CheckoutForm>
                     <OptionCards
                       {...control}
                       name="zone"
+                      ref={field.ref}
                       value={field.value}
                       onValueChange={field.onChange}
                       options={delivery.zones.map((zone) => ({

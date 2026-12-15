@@ -1,6 +1,6 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/inter';
-@import '@fontsource-variable/plus-jakarta-sans';
+@import '@fontsource-variable/bricolage-grotesque';
+@import '@fontsource-variable/figtree';
 @import './tokens.css';
 
 /*
@@ -23,8 +23,8 @@
  * re-themes everything inside it: that is how each store gets its own color.
  */
 @theme inline {
-  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
-  --font-display: 'Plus Jakarta Sans Variable', 'Inter Variable', ui-sans-serif, sans-serif;
+  --font-sans: 'Figtree Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Figtree Variable', ui-sans-serif, sans-serif;
 
   --color-surface: var(--surface);
   --color-surface-raised: var(--surface-raised);
@@ -34,6 +34,7 @@
   --color-ink-subtle: var(--ink-subtle);
   --color-line: var(--line);
   --color-line-strong: var(--line-strong);
+  --color-line-control: var(--line-control);
   --color-danger: var(--danger);
   --color-success: var(--success);
   --color-warning: var(--warning);
@@ -58,6 +59,10 @@
 
 /* Static tokens (not runtime variables). */
 @theme {
+  /* Descriptions people read to decide (products, checkout options): 15px, between sm and base. */
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.4;
+
   --animate-shimmer: shimmer 1.4s ease-in-out infinite;
 
   @keyframes shimmer {
@@ -75,7 +80,6 @@
 
   body {
     @apply bg-surface font-sans text-ink antialiased;
-    font-feature-settings: 'cv11', 'ss01';
   }
 
   h1,
@@ -99,10 +103,29 @@
       transition-duration: 0.01ms !important;
       scroll-behavior: auto !important;
     }
+
+    /*
+     * A spinner frozen after one frame reads as a hang: it pulses its opacity instead (no
+     * movement). Same layer as the reset above, so the more specific selector wins.
+     */
+    .animate-spin {
+      animation: spinner-pulse 1.6s ease-in-out infinite !important;
+    }
+  }
+}
+
+@keyframes spinner-pulse {
+  50% {
+    opacity: 0.35;
   }
 }
 
 @layer utilities {
+  /* The scalloped hem of a market-stall awning, Booth's signature shape (same as the logo). */
+  .awning-hem {
+    mask: radial-gradient(12px at 12px 0, #000 98%, transparent) 0 0 / 24px 100% repeat-x;
+  }
+
   /* Content stays clear of the iPhone home indicator. */
   .pb-safe {
     padding-bottom: max(1rem, env(safe-area-inset-bottom));
@@ -114,5 +137,36 @@
 
   .scrollbar-none::-webkit-scrollbar {
     display: none;
+  }
+}
+
+/*
+ * Grows the tappable area to at least 44px (Apple's minimum) without enlarging the drawing.
+ * `hit-area-y` only grows the height, for segmented controls whose buttons sit side by side.
+ */
+@utility hit-area {
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max(100%, 2.75rem);
+    height: max(100%, 2.75rem);
+    translate: -50% -50%;
+  }
+}
+
+@utility hit-area-y {
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset-inline: 0;
+    top: 50%;
+    height: max(100%, 2.75rem);
+    translate: 0 -50%;
   }
 }

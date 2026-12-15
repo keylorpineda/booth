@@ -1,3 +1,4 @@
+import { House } from 'lucide-react';
 import { m } from 'motion/react';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -6,7 +7,9 @@ import { Link, useLocation, useParams } from 'react-router';
 import { ErrorState } from '../components/feedback/error-state';
 import { NotFoundState } from '../components/feedback/not-found-state';
 import { WakingNotice } from '../components/feedback/waking-notice';
+import { TornReceiptIllustration } from '../components/illustrations/torn-receipt';
 import { HeaderControls } from '../components/layout/header-controls';
+import { buttonVariants } from '../components/ui/button';
 import { Skeleton } from '../components/ui/skeleton';
 import { useCartStore } from '../features/cart/cart-store';
 import { useTrackingQuery } from '../features/tracking/api';
@@ -43,8 +46,15 @@ export function TrackingPage() {
     return (
       <NotFoundState
         fullPage
+        illustration={<TornReceiptIllustration />}
         title={t('tracking.notFoundTitle')}
         description={t('tracking.notFoundDescription')}
+        action={
+          <Link to="/" className={buttonVariants({ size: 'lg', variant: 'outline' })}>
+            <House className="size-4" />
+            {t('notFound.home')}
+          </Link>
+        }
       />
     );
   }

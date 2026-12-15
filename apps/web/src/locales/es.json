@@ -14,7 +14,7 @@
   "home": {
     "tagline": "Catálogo y pedidos por WhatsApp",
     "title": "Tu tienda en línea, tus pedidos por WhatsApp.",
-    "subtitle": "Sin comisiones. Lista en dos minutos.",
+    "subtitle": "Te pagan directo a ti.",
     "ctaCreate": "Crear mi tienda",
     "demoBakery": "Ver una tienda demo",
     "flow": {
@@ -41,7 +41,8 @@
       },
       "pickup": "Retira en la tienda a las 11:00",
       "viewOrder": "Ver pedido"
-    }
+    },
+    "demoTitle": "Tiendas de ejemplo"
   },
   "storefront": {
     "openNow": "Abierto ahora",
@@ -58,14 +59,15 @@
     "emptyCatalog": "Esta tienda aún no tiene productos.",
     "lastOrder": "Ver tu pedido #{{code}}",
     "notFoundTitle": "No encontramos esta tienda",
-    "notFoundDescription": "Revisa el enlace o pídele a la tienda que te lo envíe de nuevo."
+    "notFoundDescription": "Revisa el enlace o pídele a la tienda que te lo envíe de nuevo.",
+    "deliveryFrom": "Envío desde {{fee}}"
   },
   "cart": {
     "title": "Tu pedido",
     "view": "Ver pedido",
     "subtotal": "Subtotal",
     "checkout": "Continuar",
-    "emptyTitle": "Tu carrito está vacío",
+    "emptyTitle": "Tu pedido está vacío",
     "emptyDescription": "Agrega productos con el botón +.",
     "addNamed": "Agregar {{name}}",
     "addFor": "Agregar · {{price}}",
@@ -105,7 +107,7 @@
   "tracking": {
     "title": "Pedido #{{code}}",
     "placedTitle": "¡Pedido guardado!",
-    "placedDescription": "Tu pedido #{{code}} está listo. Envíalo a la tienda para que lo confirme.",
+    "placedDescription": "Falta un paso: envía el pedido #{{code}} a la tienda para que lo confirme.",
     "sendWhatsapp": "Enviar pedido por WhatsApp",
     "whatsappHint": "Se abrirá WhatsApp con el pedido escrito. Solo toca enviar.",
     "expiresIn_one": "Si no se confirma ni se paga, el pedido se libera en {{count}} minuto.",
@@ -222,7 +224,7 @@
     "loginTitle": "Bienvenido de nuevo",
     "loginSubtitle": "Gestiona tus pedidos y tu catálogo.",
     "registerTitle": "Crea tu tienda",
-    "registerSubtitle": "Gratis y en dos minutos.",
+    "registerSubtitle": "Tu catálogo y tus pedidos en un solo lugar.",
     "noAccount": "¿No tienes cuenta? <action>Crea una</action>",
     "haveAccount": "¿Ya tienes cuenta? <action>Inicia sesión</action>",
     "restoring": "Recuperando tu sesión…",
@@ -299,7 +301,9 @@
     },
     "noPermissionTitle": "No tienes acceso a esta sección",
     "noPermissionDescription": "Pídele al dueño de la tienda que cambie tu rol.",
-    "backHome": "Ir al inicio del panel"
+    "backHome": "Ir al inicio del panel",
+    "activeOrders": "Pedidos activos",
+    "allOrders": "Ver todos"
   },
   "theme": {
     "label": "Tema",
@@ -406,7 +410,7 @@
     },
     "receiptVerification": {
       "title": "Verificación de comprobante",
-      "aiBadge": "IA",
+      "aiBadge": "Revisión automática",
       "status": {
         "MATCHED": "Parece correcto",
         "AMOUNT_MISMATCH": "Monto diferente",
@@ -422,7 +426,7 @@
         "UNVERIFIED": "No se pudieron leer los datos con certeza. Revísalo tú."
       },
       "confidence": {
-        "label": "Confianza de IA",
+        "label": "Certeza de la lectura",
         "HIGH": "Alta",
         "MEDIUM": "Media",
         "LOW": "Baja"
@@ -443,7 +447,7 @@
         "confirmPayment": "Confirmar pago",
         "paymentConfirmed": "Pago confirmado"
       },
-      "summary": "Resumen de IA",
+      "summary": "Notas de la revisión",
       "noVerification": "Comprobante enviado antes de activar la verificación automática."
     }
   },

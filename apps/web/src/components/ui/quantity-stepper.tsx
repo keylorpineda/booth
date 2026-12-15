@@ -26,7 +26,7 @@ export function QuantityStepper({
 }: QuantityStepperProps) {
   const { t } = useTranslation();
   const button = cn(
-    'grid place-items-center rounded-full text-ink transition-colors hover:bg-surface-sunken disabled:opacity-40',
+    'hit-area grid place-items-center rounded-full text-ink transition-colors hover:bg-surface-sunken disabled:opacity-40',
     size === 'sm' ? 'size-8' : 'size-11',
   );
   const willRemove = removable && value <= 1;
