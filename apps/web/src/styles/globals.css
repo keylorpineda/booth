@@ -116,3 +116,34 @@
     display: none;
   }
 }
+
+/*
+ * Grows the tappable area to at least 44px (Apple's minimum) without enlarging the drawing.
+ * `hit-area-y` only grows the height, for segmented controls whose buttons sit side by side.
+ */
+@utility hit-area {
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max(100%, 2.75rem);
+    height: max(100%, 2.75rem);
+    translate: -50% -50%;
+  }
+}
+
+@utility hit-area-y {
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset-inline: 0;
+    top: 50%;
+    height: max(100%, 2.75rem);
+    translate: 0 -50%;
+  }
+}

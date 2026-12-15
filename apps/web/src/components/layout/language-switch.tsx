@@ -26,7 +26,7 @@ export function LanguageSwitch() {
             onClick={() => {
               chooseLocale(locale);
             }}
-            className="relative rounded-full px-2.5 py-1 uppercase"
+            className="hit-area-y rounded-full px-2.5 py-1 uppercase pointer-coarse:min-w-11"
           >
             {active ? (
               <m.span
