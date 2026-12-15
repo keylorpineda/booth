@@ -75,7 +75,7 @@ export function OptionCards({
                 {option.title}
               </span>
               {option.description ? (
-                <span id={descriptionId} className="block text-sm text-ink-muted">
+                <span id={descriptionId} className="block text-body text-ink-muted">
                   {option.description}
                 </span>
               ) : null}

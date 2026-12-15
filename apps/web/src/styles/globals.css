@@ -59,6 +59,10 @@
 
 /* Static tokens (not runtime variables). */
 @theme {
+  /* Descriptions people read to decide (products, checkout options): 15px, between sm and base. */
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.4;
+
   --animate-shimmer: shimmer 1.4s ease-in-out infinite;
 
   @keyframes shimmer {
