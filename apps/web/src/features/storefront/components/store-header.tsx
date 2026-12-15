@@ -1,11 +1,13 @@
 import { m } from 'motion/react';
 
+import { Awning } from '../../../components/brand/awning';
 import { HeaderControls } from '../../../components/layout/header-controls';
 import { fadeUp } from '../../../lib/motion';
 import { useStoreContext } from '../store-context';
 import { OpenStatusBadge } from './open-status-badge';
+import { StoreInfo } from './store-info';
 
-/** Cover, logo, name and status. Without a cover, a soft brand gradient stands in. */
+/** Cover under an awning, logo, name, status and how to buy. No cover: plain brand color. */
 export function StoreHeader() {
   const { store } = useStoreContext();
   const initial = store.name.trim().charAt(0).toUpperCase();
@@ -25,9 +27,10 @@ export function StoreHeader() {
         ) : (
           <div className="size-full bg-brand" />
         )}
-        <div className="absolute top-4 right-4">
+        <div className="absolute top-7 right-4">
           <HeaderControls />
         </div>
+        <Awning className="absolute inset-x-0 top-0" />
       </div>
 
       <m.div
@@ -53,6 +56,7 @@ export function StoreHeader() {
             <span className="text-xs text-ink-subtle">{store.pricesNote}</span>
           ) : null}
         </div>
+        <StoreInfo />
       </m.div>
     </header>
   );

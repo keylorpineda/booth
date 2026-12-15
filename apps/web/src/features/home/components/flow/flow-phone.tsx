@@ -1,6 +1,7 @@
 import { AnimatePresence, m } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 
+import { Awning } from '../../../../components/brand/awning';
 import { type FlowStep } from '../../use-flow-step';
 import { CatalogScene } from './catalog-scene';
 import { ReadyScene } from './ready-scene';
@@ -14,7 +15,7 @@ const SCENES = {
   ready: ReadyScene,
 } as const;
 
-/** A phone playing the current step of the ordering flow. */
+/** A stall playing the current step of the ordering flow. */
 export function FlowPhone({ step }: { step: FlowStep }) {
   const { t } = useTranslation();
   const Scene = SCENES[step];
@@ -23,13 +24,10 @@ export function FlowPhone({ step }: { step: FlowStep }) {
     <div
       role="img"
       aria-label={t('home.flow.label')}
-      className="mx-auto w-full max-w-[18rem] rounded-[2.5rem] border border-line bg-surface-raised p-2.5 shadow-float"
+      className="mx-auto w-full max-w-[18rem] overflow-hidden rounded-card bg-surface-raised shadow-float"
     >
-      <div className="relative aspect-[9/17] overflow-hidden rounded-[2rem] border border-line bg-surface-raised">
-        <span
-          aria-hidden="true"
-          className="absolute top-2 left-1/2 z-10 h-1.5 w-16 -translate-x-1/2 rounded-full bg-line-strong"
-        />
+      <Awning />
+      <div className="relative aspect-[9/15] overflow-hidden">
         <AnimatePresence mode="wait" initial={false}>
           <m.div
             key={step}
@@ -37,7 +35,7 @@ export function FlowPhone({ step }: { step: FlowStep }) {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: -24 }}
             transition={{ duration: 0.3 }}
-            className="h-full pt-5"
+            className="h-full"
           >
             <Scene />
           </m.div>

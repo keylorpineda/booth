@@ -41,7 +41,8 @@
       },
       "pickup": "Retira en la tienda a las 11:00",
       "viewOrder": "Ver pedido"
-    }
+    },
+    "demoTitle": "Tiendas de ejemplo"
   },
   "storefront": {
     "openNow": "Abierto ahora",
@@ -58,7 +59,8 @@
     "emptyCatalog": "Esta tienda aún no tiene productos.",
     "lastOrder": "Ver tu pedido #{{code}}",
     "notFoundTitle": "No encontramos esta tienda",
-    "notFoundDescription": "Revisa el enlace o pídele a la tienda que te lo envíe de nuevo."
+    "notFoundDescription": "Revisa el enlace o pídele a la tienda que te lo envíe de nuevo.",
+    "deliveryFrom": "Envío desde {{fee}}"
   },
   "cart": {
     "title": "Tu pedido",
@@ -299,7 +301,9 @@
     },
     "noPermissionTitle": "No tienes acceso a esta sección",
     "noPermissionDescription": "Pídele al dueño de la tienda que cambie tu rol.",
-    "backHome": "Ir al inicio del panel"
+    "backHome": "Ir al inicio del panel",
+    "activeOrders": "Pedidos activos",
+    "allOrders": "Ver todos"
   },
   "theme": {
     "label": "Tema",

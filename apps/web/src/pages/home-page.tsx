@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next';
 
 import { Logo } from '../components/brand/logo';
+import { DemoStores } from '../features/home/components/demo-stores';
 import { Hero } from '../features/home/components/hero';
 import { SiteHeader } from '../features/home/components/site-header';
 
@@ -14,6 +15,7 @@ export function HomePage() {
       <SiteHeader />
       <main className="flex-1">
         <Hero />
+        <DemoStores />
       </main>
       <footer className="border-t border-line">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-6 text-sm text-ink-subtle">
