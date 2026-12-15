@@ -44,7 +44,7 @@ export function Tabs<T extends string>({
               <m.span
                 layoutId={indicatorId}
                 transition={spring.snappy}
-                className="absolute inset-x-2 -bottom-px h-0.5 rounded-full bg-brand"
+                className="absolute inset-x-2 -bottom-px h-0.5 rounded-full bg-brand-ui"
               />
             ) : null}
           </RadixTabs.Trigger>
