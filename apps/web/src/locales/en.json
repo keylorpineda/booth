@@ -41,7 +41,8 @@
       },
       "pickup": "Pick it up at the store at 11:00",
       "viewOrder": "View order"
-    }
+    },
+    "demoTitle": "Example stores"
   },
   "storefront": {
     "openNow": "Open now",
@@ -58,7 +59,8 @@
     "emptyCatalog": "This store has no products yet.",
     "lastOrder": "See your order #{{code}}",
     "notFoundTitle": "We couldn't find this store",
-    "notFoundDescription": "Check the link or ask the store to send it again."
+    "notFoundDescription": "Check the link or ask the store to send it again.",
+    "deliveryFrom": "Delivery from {{fee}}"
   },
   "cart": {
     "title": "Your order",
@@ -299,7 +301,9 @@
     },
     "noPermissionTitle": "You do not have access to this section",
     "noPermissionDescription": "Ask the store owner to change your role.",
-    "backHome": "Go to the dashboard home"
+    "backHome": "Go to the dashboard home",
+    "activeOrders": "Active orders",
+    "allOrders": "See all"
   },
   "theme": {
     "label": "Theme",
