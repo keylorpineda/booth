@@ -5,7 +5,7 @@ import {
   Copy,
   FileText,
   HelpCircle,
-  Sparkles,
+  ReceiptText,
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { toast } from 'sonner';
@@ -66,7 +66,7 @@ function ReceiptVerificationCardContent({ order, formatMoney, actions }: Content
   };
 
   return (
-    <DetailCard title={t('orders.receiptVerification.title')} icon={Sparkles}>
+    <DetailCard title={t('orders.receiptVerification.title')} icon={ReceiptText}>
       <div className="flex flex-col gap-3.5">
         <div className="flex items-center justify-between gap-2">
           <span className="text-xs font-semibold tracking-wider text-ink-muted uppercase">

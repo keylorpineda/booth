@@ -14,7 +14,7 @@
   "home": {
     "tagline": "Online catalog with WhatsApp ordering",
     "title": "Your online store, your orders on WhatsApp.",
-    "subtitle": "No commissions. Ready in two minutes.",
+    "subtitle": "Customers pay you directly.",
     "ctaCreate": "Create my store",
     "demoBakery": "See a demo store",
     "flow": {
@@ -65,7 +65,7 @@
     "view": "View order",
     "subtotal": "Subtotal",
     "checkout": "Continue",
-    "emptyTitle": "Your cart is empty",
+    "emptyTitle": "Your order is empty",
     "emptyDescription": "Add products with the + button.",
     "addNamed": "Add {{name}}",
     "addFor": "Add · {{price}}",
@@ -105,7 +105,7 @@
   "tracking": {
     "title": "Order #{{code}}",
     "placedTitle": "Order saved!",
-    "placedDescription": "Your order #{{code}} is ready. Send it to the store so they can confirm it.",
+    "placedDescription": "One more step: send order #{{code}} to the store so they can confirm it.",
     "sendWhatsapp": "Send order on WhatsApp",
     "whatsappHint": "WhatsApp opens with the order already written. Just tap send.",
     "expiresIn_one": "If it isn't confirmed or paid, the order is released in {{count}} minute.",
@@ -222,7 +222,7 @@
     "loginTitle": "Welcome back",
     "loginSubtitle": "Manage your orders and catalog.",
     "registerTitle": "Create your store",
-    "registerSubtitle": "Free, in two minutes.",
+    "registerSubtitle": "Your catalog and orders in one place.",
     "noAccount": "No account yet? <action>Create one</action>",
     "haveAccount": "Already have an account? <action>Sign in</action>",
     "restoring": "Restoring your session…",
@@ -406,7 +406,7 @@
     },
     "receiptVerification": {
       "title": "Receipt verification",
-      "aiBadge": "AI",
+      "aiBadge": "Automatic check",
       "status": {
         "MATCHED": "Looks right",
         "AMOUNT_MISMATCH": "Amount mismatch",
@@ -422,7 +422,7 @@
         "UNVERIFIED": "The details could not be read with certainty. Please check it yourself."
       },
       "confidence": {
-        "label": "AI Confidence",
+        "label": "Reading certainty",
         "HIGH": "High",
         "MEDIUM": "Medium",
         "LOW": "Low"
@@ -443,7 +443,7 @@
         "confirmPayment": "Confirm payment",
         "paymentConfirmed": "Payment confirmed"
       },
-      "summary": "AI Summary",
+      "summary": "Check notes",
       "noVerification": "Receipt uploaded before automatic verification was enabled."
     }
   },
