@@ -1,6 +1,9 @@
 import { cn } from '../../lib/cn';
 
-/** Vector spinner: a rotating arc. Decorative, so hidden from assistive technology. */
+/**
+ * Vector spinner: a rotating arc, or a pulsing one with reduced motion (see globals.css).
+ * Decorative, so hidden from assistive technology.
+ */
 export function Spinner({ className }: { className?: string }) {
   return (
     <svg
