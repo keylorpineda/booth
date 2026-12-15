@@ -1,4 +1,4 @@
-import { AlertCircle, AlertTriangle, Copy, HelpCircle, Sparkles } from 'lucide-react';
+import { AlertCircle, AlertTriangle, Copy, HelpCircle, ReceiptText } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
 import { type ReceiptVerificationStatus } from '@booth/shared';
@@ -25,7 +25,7 @@ export function ReceiptVerificationBadge({
     case 'MATCHED':
       return (
         <Badge tone="success" className={className}>
-          {showIcon ? <Sparkles className="size-3.5" /> : null}
+          {showIcon ? <ReceiptText className="size-3.5" /> : null}
           {t('orders.receiptVerification.status.MATCHED')}
         </Badge>
       );
