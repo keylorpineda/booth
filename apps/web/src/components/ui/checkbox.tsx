@@ -33,7 +33,7 @@ export function Checkbox({
         onCheckedChange={(value) => {
           onCheckedChange(value === true);
         }}
-        className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg border-2 border-line-control bg-surface-raised transition-colors aria-[invalid=true]:border-danger data-[state=checked]:border-brand data-[state=checked]:bg-brand"
+        className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-lg border-2 border-line-control bg-surface-raised transition-colors aria-[invalid=true]:border-danger data-[state=checked]:border-brand-ui data-[state=checked]:bg-brand"
         {...aria}
       >
         <svg viewBox="0 0 24 24" className="size-4 text-brand-foreground" aria-hidden="true">

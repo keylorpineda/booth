@@ -23,6 +23,9 @@
 
   --brand: #4f46e5;
   --brand-foreground: #ffffff;
+  /* Brand color adjusted to reach 3:1 on each theme's surfaces (lib/brand-ui.ts). */
+  --brand-ui-light: #4f46e5;
+  --brand-ui-dark: #584fe6;
 
   --radius-control: 0.75rem;
   --radius-card: 1.25rem;
@@ -46,6 +49,8 @@
   --brand-strong: color-mix(in oklab, var(--brand) 82%, black);
   /* Brand-tinted text that stays readable on the surfaces. */
   --brand-ink: color-mix(in oklab, var(--brand) 75%, var(--ink));
+  /* Focus rings and active indicators: never the raw brand, which can vanish on the surface. */
+  --brand-ui: var(--brand-ui-light);
 }
 
 /*
@@ -71,6 +76,7 @@
     --warning-ink: oklch(0.83 0.14 80);
     --brand-soft: color-mix(in oklab, var(--brand) 22%, var(--surface-raised));
     --brand-ink: color-mix(in oklab, var(--brand) 55%, var(--ink));
+    --brand-ui: var(--brand-ui-dark);
     --shadow-card: 0 1px 2px oklch(0 0 0 / 0.4), 0 0 0 1px oklch(1 0 0 / 0.04);
     --shadow-float: 0 16px 40px -12px oklch(0 0 0 / 0.7), 0 0 0 1px oklch(1 0 0 / 0.06);
   }
@@ -94,6 +100,7 @@
   --warning-ink: oklch(0.83 0.14 80);
   --brand-soft: color-mix(in oklab, var(--brand) 22%, var(--surface-raised));
   --brand-ink: color-mix(in oklab, var(--brand) 55%, var(--ink));
+  --brand-ui: var(--brand-ui-dark);
   --shadow-card: 0 1px 2px oklch(0 0 0 / 0.4), 0 0 0 1px oklch(1 0 0 / 0.04);
   --shadow-float: 0 16px 40px -12px oklch(0 0 0 / 0.7), 0 0 0 1px oklch(1 0 0 / 0.06);
 }
