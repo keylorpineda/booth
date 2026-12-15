@@ -16,7 +16,8 @@ export function RegisterPage() {
         <Trans
           i18nKey="auth.haveAccount"
           components={{
-            link: (
+            // Not "link": that is a void HTML element, so react-i18next 18 would drop its text.
+            action: (
               <Link
                 to={`/login${search}`}
                 className="font-semibold text-brand-ink underline-offset-4 hover:underline"
