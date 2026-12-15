@@ -80,13 +80,13 @@ export function OptionCards({
             value={option.value}
             aria-labelledby={titleId}
             aria-describedby={option.description ? descriptionId : undefined}
-            className="relative flex min-h-14 items-center gap-3 rounded-card border border-line-control bg-surface-raised px-4 py-3 text-left transition-colors hover:border-ink-subtle focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-surface focus-visible:outline-none"
+            className="relative flex min-h-14 items-center gap-3 rounded-card border border-line-control bg-surface-raised px-4 py-3 text-left transition-colors hover:border-ink-subtle focus-visible:ring-2 focus-visible:ring-brand-ui focus-visible:ring-offset-2 focus-visible:ring-offset-surface focus-visible:outline-none"
           >
             {selected ? (
               <m.span
                 layoutId={`${name}-ring`}
                 transition={spring.snappy}
-                className="absolute inset-0 rounded-card border-2 border-brand bg-brand-soft/60"
+                className="absolute inset-0 rounded-card border-2 border-brand-ui bg-brand-soft/60"
               />
             ) : null}
             {option.icon ? <span className="relative text-brand-ink">{option.icon}</span> : null}

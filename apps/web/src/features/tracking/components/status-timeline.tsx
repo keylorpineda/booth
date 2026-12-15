@@ -33,7 +33,7 @@ export function StatusTimeline() {
       />
       <m.span
         aria-hidden="true"
-        className="absolute top-9 left-[2.15rem] w-0.5 origin-top rounded-full bg-brand"
+        className="absolute top-9 left-[2.15rem] w-0.5 origin-top rounded-full bg-brand-ui"
         style={{ height: 'calc(100% - 4.5rem)' }}
         initial={{ scaleY: 0 }}
         animate={{ scaleY: current / (STEPS.length - 1) }}
@@ -54,7 +54,7 @@ export function StatusTimeline() {
               className={cn(
                 'relative z-10 grid size-8 place-items-center rounded-full border-2',
                 done
-                  ? 'border-brand bg-brand text-brand-foreground'
+                  ? 'border-brand-ui bg-brand text-brand-foreground'
                   : 'border-line-strong bg-surface-raised',
               )}
             >

@@ -49,7 +49,7 @@ export function CategoryTabs({ tabs }: { tabs: CategoryTab[] }) {
                 <m.span
                   layoutId="category-pill"
                   transition={spring.snappy}
-                  className="absolute inset-0 rounded-full bg-brand"
+                  className="absolute inset-0 rounded-full bg-brand ring-1 ring-brand-ui ring-inset"
                 />
               ) : null}
               <span className="relative">{tab.label}</span>

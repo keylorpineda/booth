@@ -45,6 +45,7 @@
   --color-brand-soft: var(--brand-soft);
   --color-brand-strong: var(--brand-strong);
   --color-brand-ink: var(--brand-ink);
+  --color-brand-ui: var(--brand-ui);
 
   --radius-control: var(--radius-control);
   --radius-card: var(--radius-card);
@@ -91,7 +92,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--brand);
+    outline: 2px solid var(--brand-ui);
     outline-offset: 2px;
   }
 
