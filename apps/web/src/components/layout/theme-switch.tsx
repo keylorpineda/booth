@@ -31,7 +31,7 @@ export function ThemeSwitch() {
             onClick={() => {
               chooseColorScheme(scheme);
             }}
-            className="relative grid size-7 place-items-center rounded-full text-ink-muted aria-pressed:text-ink"
+            className="hit-area-y grid size-7 place-items-center rounded-full text-ink-muted aria-pressed:text-ink pointer-coarse:w-11"
           >
             {active ? (
               <m.span
