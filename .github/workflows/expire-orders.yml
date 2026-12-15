@@ -2,8 +2,9 @@ name: Expire Orders Job
 
 on:
   schedule:
-    # Runs every 10 minutes to process order expirations and keep Render warm
-    - cron: '*/10 * * * *'
+    # Every 6 hours, offset from the in-process job. Each call wakes the database (Neon free
+    # compute); keeping the API warm is the uptime monitor's job, through /health.
+    - cron: '30 */6 * * *'
   workflow_dispatch:
 
 concurrency:

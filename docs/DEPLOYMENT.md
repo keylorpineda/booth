@@ -37,7 +37,7 @@ This guide covers deploying Booth on the free tiers of **Neon** (PostgreSQL), **
 
 - **First-party auth cookie**: The browser only communicates directly with the Vercel domain. Vercel rewrites `/api/*` to Render, ensuring the HTTP-only refresh cookie (`booth.refresh`) remains first-party without cross-site cookie restrictions.
 - **Cold start handling**: When Render sleeps, opening the storefront displays a subtle non-blocking notice (`WakingNotice`) while the inline prefetch script in `index.html` initiates the backend wake-up.
-- **Automated upkeep**: A scheduled GitHub Actions workflow pings `POST /api/internal/jobs/expire-orders` every 10 minutes, running background stock expirations and keeping the instance warm during peak hours.
+- **Automated upkeep**: Orders expire lazily (checkout, listing, tracking). An in-process job (every 3 hours) and a GitHub Actions workflow calling `POST /api/internal/jobs/expire-orders` (every 6 hours) release stock of abandoned orders. Both are infrequent on purpose: every run wakes the Neon database, whose free plan allows about 400 active hours a month at 0.25 CU. Keep the API warm with an uptime monitor on `/health`, which never touches the database.
 
 ---
 
