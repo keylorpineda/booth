@@ -18,6 +18,7 @@ import { storefrontKeys } from '../../storefront/api';
 import { useStoreContext } from '../../storefront/store-context';
 import { usePlaceOrderMutation, useQuoteQuery } from '../api';
 import { CASH, type CheckoutForm, checkoutFormSchema, toOrderInput } from '../checkout-form';
+import { quotableRequest } from '../quote-request';
 import { ContactSection } from './contact-section';
 import { FulfillmentSection } from './fulfillment-section';
 import { OrderSummary } from './order-summary';
@@ -61,13 +62,8 @@ export function CheckoutView({ catalog }: { catalog: PublicCatalog }) {
     }),
     [cart.lines, fulfillment, deliveryZoneId],
   );
-  // Before a zone is chosen, quote as pickup so the customer still sees the subtotal.
-  const quote = useQuoteQuery(
-    slug,
-    quoteRequest.fulfillment === 'DELIVERY' && !quoteRequest.deliveryZoneId
-      ? { ...quoteRequest, fulfillment: 'PICKUP' }
-      : quoteRequest,
-  );
+  const quotable = quotableRequest(quoteRequest, store.fulfillment.pickup.enabled);
+  const quote = useQuoteQuery(slug, quotable);
 
   if (cart.lines.length === 0 && !placeOrder.isSuccess)
     return <Navigate to={`/s/${slug}`} replace />;
@@ -116,10 +112,17 @@ export function CheckoutView({ catalog }: { catalog: PublicCatalog }) {
         <ContactSection form={form} />
         <FulfillmentSection form={form} />
         <PaymentSection form={form} />
-        <OrderSummary quote={quote.data} loading={quote.isFetching} />
+        <OrderSummary
+          quote={quotable ? quote.data : undefined}
+          loading={quote.isFetching}
+          draft={quotable ? undefined : cart}
+        />
         <PrivacyConsent form={form} />
       </m.div>
-      <PlaceOrderBar total={quote.data?.totalMinor} submitting={placeOrder.isPending} />
+      <PlaceOrderBar
+        total={quotable ? quote.data?.totalMinor : undefined}
+        submitting={placeOrder.isPending}
+      />
     </form>
   );
 }
