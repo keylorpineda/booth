@@ -54,10 +54,7 @@ export function StatusScreen({
           {illustration}
         </m.div>
         {code ? (
-          <m.p
-            variants={fadeUp}
-            className="mt-6 rounded-full bg-brand-soft px-3 py-1 text-xs font-bold tracking-wide text-brand-ink uppercase"
-          >
+          <m.p variants={fadeUp} className="mt-6 text-sm font-semibold text-ink-muted">
             {code}
           </m.p>
         ) : null}

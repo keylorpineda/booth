@@ -7,6 +7,7 @@ import { Link, useLocation, useParams } from 'react-router';
 import { ErrorState } from '../components/feedback/error-state';
 import { NotFoundState } from '../components/feedback/not-found-state';
 import { WakingNotice } from '../components/feedback/waking-notice';
+import { TornReceiptIllustration } from '../components/illustrations/torn-receipt';
 import { HeaderControls } from '../components/layout/header-controls';
 import { buttonVariants } from '../components/ui/button';
 import { Skeleton } from '../components/ui/skeleton';
@@ -45,6 +46,7 @@ export function TrackingPage() {
     return (
       <NotFoundState
         fullPage
+        illustration={<TornReceiptIllustration />}
         title={t('tracking.notFoundTitle')}
         description={t('tracking.notFoundDescription')}
         action={
