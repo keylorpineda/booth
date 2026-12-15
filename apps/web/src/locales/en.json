@@ -223,8 +223,8 @@
     "loginSubtitle": "Manage your orders and catalog.",
     "registerTitle": "Create your store",
     "registerSubtitle": "Free, in two minutes.",
-    "noAccount": "No account yet? <link>Create one</link>",
-    "haveAccount": "Already have an account? <link>Sign in</link>",
+    "noAccount": "No account yet? <action>Create one</action>",
+    "haveAccount": "Already have an account? <action>Sign in</action>",
     "restoring": "Restoring your session…",
     "sessionExpired": "Your session expired. Sign in again to continue."
   },
