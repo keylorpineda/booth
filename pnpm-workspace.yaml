@@ -22,3 +22,4 @@ overrides:
   glob@>=9.0.0 <14.0.6: ^14.0.6 # dev tooling only (jest)
   minimatch@>=7.0.0 <11.0.10: ^11.0.10 # dev tooling only
   cross-spawn@>=7.0.0 <7.1.1: ^7.1.1 # dev tooling only (eslint), Windows command injection
+  mysql2@<=3.24.6: ^3.25.0 # via prisma (CLI only), SQL injection
