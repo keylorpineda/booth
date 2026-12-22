@@ -24,8 +24,8 @@
   --brand: #3f36c4;
   --brand-foreground: #ffffff;
   /* Brand color adjusted to reach 3:1 on each theme's surfaces (lib/brand-ui.ts). */
-  --brand-ui-light: #4f46e5;
-  --brand-ui-dark: #584fe6;
+  --brand-ui-light: #3f36c4;
+  --brand-ui-dark: #5c54cd;
 
   --radius-control: 0.625rem;
   --radius-card: 0.875rem;
