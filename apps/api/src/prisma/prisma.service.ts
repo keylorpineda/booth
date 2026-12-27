@@ -9,7 +9,12 @@ import { storeScope } from './store-scope';
 @Injectable()
 export class PrismaService extends PrismaClient implements OnModuleDestroy {
   constructor(@InjectConfig() config: AppConfig) {
-    super({ adapter: new PrismaPg({ connectionString: config.databaseUrl }) });
+    super({
+      adapter: new PrismaPg({ connectionString: config.databaseUrl }),
+      // The database suspends when idle. Prisma's default of 2 s to open a transaction can expire
+      // while it wakes up, failing the first checkout or scheduled job after a quiet period.
+      transactionOptions: { maxWait: 10_000 },
+    });
 
     /*
      * Inside an owner request (StoreScopeInterceptor) every query made through this service goes
