@@ -27,6 +27,11 @@ updates:
       # Node types follow the runtime major (Node 24)
       - dependency-name: '@types/node'
         update-types: [version-update:semver-major]
+      # Prisma 8 drops `prisma generate` and the generated client: moving to it is a migration
+      - dependency-name: prisma
+        update-types: [version-update:semver-major]
+      - dependency-name: '@prisma/*'
+        update-types: [version-update:semver-major]
       # 8.73+ adds no-unsafe-class-instance-assignment to the strict preset, which flags NestJS
       # bootstrap options (a class Nest declares but does not export). Remove once fixed upstream.
       - dependency-name: typescript-eslint
